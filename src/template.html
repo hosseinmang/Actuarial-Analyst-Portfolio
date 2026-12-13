@@ -83,9 +83,9 @@ __extension.html__<section id="review"><div class="line">Practice record &nbsp; 
 <div class="split"><div><h3>Scope and accountability</h3><p>South African educational case. The <a href="https://actuaries.org.uk/media/klzbk1eh/aps-x1-applying-standards-actuarial-work.pdf">IFoA’s APS X1</a> frames the assessment of geography, intended users and relevant standards. The practice record considers South Africa’s APN 901 and explains the limits of this exercise.</p>
 <p>Under the <a href="https://actuaries.org.uk/standards/standards-and-guidance/the-actuaries-code">Actuaries’ Code</a>, pressure to justify repricing calls for an explicit challenge. Keep the forecast errors, record objections and escalate any request to suppress material evidence.</p></div>
 <div><h3>Review remains open</h3><p>The <a href="https://actuaries.org.uk/media/lovd422w/aps-x2-version-11.pdf">APS X2</a> review assessment separates automated checks from independent peer review. No human review or sign-off is claimed. A qualified reviewer should challenge development factors, comparability and asset availability before anyone relies on the figures.</p><div class="links"><a href="sources.md">Sources and assumptions ↗</a><a href="practice.md">Review record ↗</a><a href="results/backtest.csv">Validation data ↗</a><a href="src/model.py">Python ↗</a><a href="src/asof.sql">SQL ↗</a></div></div></div></section>
-<div class="links" style="padding:22px 0"><a href="PowerBI/Portfolio.pbip">Power BI project</a><a href="src/analysis.R">R models</a><a href="src/controls.sas">SAS reconciliation</a><a href="src/PricingAudit.bas">Excel VBA module</a></div></article>
+<div class="links" style="padding:22px 0"><a href="https://github.com/hosseinmang/Actuarial-Analyst-Portfolio/archive/refs/heads/main.zip">Full portfolio with Power BI (ZIP)</a><a href="src/analysis.R">R models</a><a href="src/controls.sas">SAS reconciliation</a><a href="src/PricingAudit.bas">Excel VBA module</a></div></article>
 <footer><div class="foot"><div class="line">Hossein Monyemakwele &nbsp; / &nbsp; Johannesburg</div><p>Statistics graduate and IFoA student. This independent portfolio exercise uses AI-assisted development, published aggregate data and deterministic sensitivities. It contains no employer data or client recommendations.</p>
-<div class="links"><a href="brief.pdf">Read the briefing</a><a href="pricing.xlsx">Open the Excel model</a><a href="README.md">Reproduce the work</a><a href="https://github.com/hosseinmang">GitHub ↗</a><a href="https://www.linkedin.com/in/hossein-monyemakwele-0b490a213/">LinkedIn ↗</a></div></div></footer>
+<div class="links"><a href="brief.pdf">Read the briefing</a><a href="pricing.xlsx">Excel model</a><a href="pricing-audit.xlsm">Excel with VBA</a><a href="README.md">Reproduce the work</a><a href="https://github.com/hosseinmang">GitHub ↗</a><a href="https://www.linkedin.com/in/hossein-monyemakwele-0b490a213/">LinkedIn ↗</a></div></div></footer>
 <script>
 const S=__RESULTS__, el=id=>document.getElementById(id), num=id=>Number(el(id).value), set=(id,html)=>el(id).innerHTML=html;
 const zar=(x,n=0)=>(x<0?'−':'')+'R'+Math.abs(x).toLocaleString('en-US',{minimumFractionDigits:n,maximumFractionDigits:n}),pct=x=>(100*x).toFixed(2)+'%',mil=x=>zar(x/1e6,2)+'m';
@@ -117,4 +117,10 @@ set('industry',table(['Year','Claims paid','Benefits','Average'],S.funeral.map(x
 function plan(){let [a,b,c]=S.member[num('plan')];set('rates',table(['Monthly','2023','2024'],[['Premium',zar(b),zar(c)],['Per R1,000',zar(b*1000/a,2),zar(c*1000/a,2)],['Annual ceiling',pct(12*b/a),pct(12*c/a)]])+'Premium increase of '+pct(c/b-1))}
 function stress(){let x=num('delay')/100;set('pct',pct(x));set('stress',table(['R million','2023','2024'],['Within-year gap','Open assets used','Deferred','Balance'].map((n,i)=>[n,...S.liquidity.map(a=>{let o=a.open-(el('equity').checked?0:a.unlisted);return fmt([a.gap,o,a.reinsurance*x,a.gap+o-a.reinsurance*x][i])})]),3))}
 for(let [id,fn] of Object.entries({basis:reserve,plan,delay:stress,equity:stress})){el(id).oninput=fn;fn()}
-__extension.js__</script></html>
+__extension.js__if(location.hostname.endsWith('github.io')){
+ for(const a of document.querySelectorAll('a[href]')){
+ const path=a.getAttribute('href');
+ if(path.endsWith('.md')||path.startsWith('src/'))a.href='https://github.com/hosseinmang/Actuarial-Analyst-Portfolio/blob/main/'+path;
+ }
+}
+</script></html>
