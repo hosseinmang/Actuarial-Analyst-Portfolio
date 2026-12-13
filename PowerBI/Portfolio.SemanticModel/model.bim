@@ -1,0 +1,248 @@
+{
+  "name": "Portfolio",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-ZA",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "tables": [
+      {
+        "name": "Earnings",
+        "columns": [
+          {
+            "name": "Period",
+            "sourceColumn": "Period",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "revenue",
+            "sourceColumn": "revenue",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "expense",
+            "sourceColumn": "expense",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "held",
+            "sourceColumn": "held",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "service",
+            "sourceColumn": "service",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "issued_finance",
+            "sourceColumn": "issued_finance",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "held_finance",
+            "sourceColumn": "held_finance",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "net",
+            "sourceColumn": "net",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Service Rm",
+            "expression": "SUM(Earnings[revenue])+SUM(Earnings[expense])+SUM(Earnings[held])",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Finance Rm",
+            "expression": "SUM(Earnings[issued_finance])+SUM(Earnings[held_finance])",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Net Rm",
+            "expression": "[Service Rm]+[Finance Rm]",
+            "formatString": "#,0;(#,0);0"
+          },
+          {
+            "name": "Tie out Rm",
+            "expression": "[Net Rm]-SUM(Earnings[net])",
+            "formatString": "#,0;(#,0);0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Earnings",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "#table(type table [Period = text, revenue = number, expense = number, held = number, service = number, issued_finance = number, held_finance = number, net = number], {{\"2023 Shareholder\", 36250, -30015, -4240, 1995, -1512, 646, 1129}, {\"2023 Policyholder\", 10632, -7215, -2595, 822, -468, -712, -358}, {\"2024 Shareholder\", 39235, -31753, -3785, 3697, -846, 300, 3151}, {\"2024 Policyholder\", 13082, -8227, -4040, 815, -1801, -535, -1521}})"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Capital",
+        "columns": [
+          {
+            "name": "year",
+            "sourceColumn": "year",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "available",
+            "sourceColumn": "available",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "required",
+            "sourceColumn": "required",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "reported_pct",
+            "sourceColumn": "reported_pct",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Coverage %",
+            "expression": "DIVIDE(SELECTEDVALUE(Capital[available]),SELECTEDVALUE(Capital[required]))",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Lower band %",
+            "expression": "IF(HASONEVALUE(Capital[year]),1.45)",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Upper band %",
+            "expression": "IF(HASONEVALUE(Capital[year]),1.65)",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Buffer Rm",
+            "expression": "IF(HASONEVALUE(Capital[year]),MAX(Capital[available])-1.45*MAX(Capital[required]))",
+            "formatString": "#,0;(#,0);0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Capital",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "#table(type table [year = text, available = number, required = number, reported_pct = number], {{\"2023\", 13700, 8800, 155}, {\"2024\", 15800, 9500, 166}})"
+            }
+          }
+        ]
+      },
+      {
+        "name": "Pensions",
+        "columns": [
+          {
+            "name": "year",
+            "sourceColumn": "year",
+            "dataType": "string",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "assets",
+            "sourceColumn": "assets",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "accrued",
+            "sourceColumn": "accrued",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "mortality",
+            "sourceColumn": "mortality",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "past_increases",
+            "sourceColumn": "past_increases",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "future_increases",
+            "sourceColumn": "future_increases",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "solvency",
+            "sourceColumn": "solvency",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "reserves",
+            "sourceColumn": "reserves",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "before",
+            "sourceColumn": "before",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "after",
+            "sourceColumn": "after",
+            "dataType": "int64",
+            "summarizeBy": "none"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Basic funding %",
+            "expression": "DIVIDE(SELECTEDVALUE(Pensions[assets]),SELECTEDVALUE(Pensions[accrued]))",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Full funding %",
+            "expression": "DIVIDE(SELECTEDVALUE(Pensions[assets]),SELECTEDVALUE(Pensions[accrued])+SELECTEDVALUE(Pensions[reserves]))",
+            "formatString": "0.00%"
+          },
+          {
+            "name": "Reserve capacity %",
+            "expression": "DIVIDE(SELECTEDVALUE(Pensions[before]),SELECTEDVALUE(Pensions[reserves]))",
+            "formatString": "0.00%"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Pensions",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "#table(type table [year = text, assets = number, accrued = number, mortality = number, past_increases = number, future_increases = number, solvency = number, reserves = number, before = number, after = number], {{\"2021\", 2041346, 1854519, 49955, 242750, 140983, 459152, 892840, 186827, -706013}, {\"2024\", 2343754, 1969521, 46106, 242734, 213171, 401040, 903051, 374233, -528818}})"
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+.pbi/
+*.pbix
+~$*
+__pycache__/
+.Rhistory
+.RData
+*.log

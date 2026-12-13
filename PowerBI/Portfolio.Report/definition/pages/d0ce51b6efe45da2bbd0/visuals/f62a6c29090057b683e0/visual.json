@@ -1,0 +1,69 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "f62a6c29090057b683e0",
+  "position": {
+    "x": 42,
+    "y": 28,
+    "width": 1196,
+    "height": 395,
+    "z": 0,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "clusteredBarChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pensions"
+                    }
+                  },
+                  "Property": "year"
+                }
+              },
+              "queryRef": "Pensions.year",
+              "nativeQueryRef": "year"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pensions"
+                    }
+                  },
+                  "Property": "Basic funding %"
+                }
+              },
+              "queryRef": "Pensions.Basic funding %",
+              "nativeQueryRef": "Basic funding %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pensions"
+                    }
+                  },
+                  "Property": "Full funding %"
+                }
+              },
+              "queryRef": "Pensions.Full funding %",
+              "nativeQueryRef": "Full funding %"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

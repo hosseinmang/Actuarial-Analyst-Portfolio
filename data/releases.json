@@ -1,0 +1,51 @@
+[
+  {
+    "index": 6,
+    "month": "January",
+    "through": 202604,
+    "url": "https://www.samrc.ac.za/sites/default/files/attachments/2026-03/Estimated%20deaths%20for%20SA%20--%202020w01-2026w04__v2.xlsx",
+    "sha256": "76d7c315016c0715ffc51a7cb0f71286d680b4c4da2a2fc4c2d5cbd35f63d3c4"
+  },
+  {
+    "index": 5,
+    "month": "February",
+    "through": 202608,
+    "url": "https://www.samrc.ac.za/sites/default/files/attachments/2026-05/Estimated%20deaths%20for%20SA%20--%202020w01-2026w08__v2.xlsx",
+    "sha256": "b2dd6cf7fa28d8502dfacd13225806311f88f437462965b51c8bf49e60fee43f"
+  },
+  {
+    "index": 4,
+    "month": "March",
+    "through": 202612,
+    "url": "https://www.samrc.ac.za/sites/default/files/attachments/2026-05/Estimated%20deaths%20for%20SA%20--%202020w01-2026w12__v2.xlsx",
+    "sha256": "59576d4810bcbfaccefcbaa40d13a14b1e0629c9ed334adae406c59ca0601036"
+  },
+  {
+    "index": 3,
+    "month": "April",
+    "through": 202617,
+    "url": "https://www.samrc.ac.za/sites/default/files/attachments/2026-05/Estimated%20deaths%20for%20SA%20--%202020w01-2026w17__v2.xlsx",
+    "sha256": "940741eddea9e0f3057c022d4ef3ae83c05e39de66bb9b022f0e5d16e60f082c"
+  },
+  {
+    "index": 2,
+    "month": "May",
+    "through": 202621,
+    "url": "https://www.samrc.ac.za/sites/default/files/attachments/2026-07/Estimated%20deaths%20for%20SA%20--%202020w01-2026w21__v2.xlsx",
+    "sha256": "7356002aa36787d48a227ad04a863faa61c22b85454c6487bfbc4a997e2a06bc"
+  },
+  {
+    "index": 1,
+    "month": "June",
+    "through": 202625,
+    "url": "https://www.samrc.ac.za/sites/default/files/attachments/2026-08/Estimated%20deaths%20for%20SA%20--%202020w01-2026w25__v2.xlsx",
+    "sha256": "68bf5f6aa985c0d01382eb5a286c3f77244390523f220de28d5510a3d2124151"
+  },
+  {
+    "index": 0,
+    "month": "July",
+    "through": 202630,
+    "url": "https://www.samrc.ac.za/sites/default/files/attachments/2026-09/Estimated%20deaths%20for%20SA%20--%202020w01-2026w30__v2.xlsx",
+    "sha256": "9aa3d5daa3ad2b08af2ace5e050ff05603bfc2ee6f7ca4f73818c01cb27ab932"
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "a73c84a885ac5b32aaef",
+  "position": {
+    "x": 42,
+    "y": 445,
+    "width": 1196,
+    "height": 245,
+    "z": 1,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pensions"
+                    }
+                  },
+                  "Property": "year"
+                }
+              },
+              "queryRef": "Pensions.year",
+              "nativeQueryRef": "year"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pensions"
+                    }
+                  },
+                  "Property": "Basic funding %"
+                }
+              },
+              "queryRef": "Pensions.Basic funding %",
+              "nativeQueryRef": "Basic funding %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pensions"
+                    }
+                  },
+                  "Property": "Full funding %"
+                }
+              },
+              "queryRef": "Pensions.Full funding %",
+              "nativeQueryRef": "Full funding %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pensions"
+                    }
+                  },
+                  "Property": "Reserve capacity %"
+                }
+              },
+              "queryRef": "Pensions.Reserve capacity %",
+              "nativeQueryRef": "Reserve capacity %"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

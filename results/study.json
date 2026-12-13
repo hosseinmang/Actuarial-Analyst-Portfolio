@@ -1,0 +1,849 @@
+{
+  "santam": "https://www.santam.co.za/media/lx3fcvg3/2024-financial-statements.pdf",
+  "sha256": "FA91BF5399E0F908BC950CA6FA8B3439E3695AFC00D7AD78B5477652D675BBD9",
+  "gross": [
+    [
+      14340,
+      14429,
+      16544,
+      14357,
+      11138,
+      11680,
+      10804,
+      12114,
+      10414
+    ],
+    [
+      18856,
+      22914,
+      20381,
+      15577,
+      15083,
+      13902,
+      15785,
+      13470
+    ],
+    [
+      24279,
+      22474,
+      16966,
+      15514,
+      15693,
+      16344,
+      13837
+    ],
+    [
+      22977,
+      17374,
+      15695,
+      15886,
+      16490,
+      14072
+    ],
+    [
+      17740,
+      15818,
+      15978,
+      16641,
+      14531
+    ],
+    [
+      15894,
+      16005,
+      16742,
+      14593
+    ],
+    [
+      16005,
+      16742,
+      14593
+    ],
+    [
+      16742,
+      14593
+    ],
+    [
+      14593
+    ]
+  ],
+  "net": [
+    [
+      13228,
+      13106,
+      12908,
+      12017,
+      10375,
+      10429,
+      9716,
+      9935,
+      9208
+    ],
+    [
+      16686,
+      16441,
+      14723,
+      13571,
+      12928,
+      11924,
+      12276,
+      11257
+    ],
+    [
+      16866,
+      15065,
+      14163,
+      13220,
+      12244,
+      12517,
+      11461
+    ],
+    [
+      15174,
+      14273,
+      13347,
+      12378,
+      12584,
+      11578
+    ],
+    [
+      14408,
+      13438,
+      12432,
+      12697,
+      11903
+    ],
+    [
+      13495,
+      12452,
+      12769,
+      11950
+    ],
+    [
+      12452,
+      12769,
+      11950
+    ],
+    [
+      12769,
+      11950
+    ],
+    [
+      11950
+    ]
+  ],
+  "grossPaid": [
+    9819,
+    17340,
+    22887,
+    21513,
+    16917,
+    15409,
+    15636,
+    16310,
+    13171
+  ],
+  "netPaid": [
+    9260,
+    15824,
+    16561,
+    14651,
+    14054,
+    13123,
+    12139,
+    12546,
+    11073
+  ],
+  "grossBridge": [
+    12424,
+    3185,
+    -785,
+    1617,
+    601,
+    17042
+  ],
+  "netBridge": [
+    7797,
+    2622,
+    -479,
+    834,
+    570,
+    11344
+  ],
+  "liquidity": [
+    {
+      "year": 2023,
+      "investments": 4294,
+      "insurance": 340,
+      "reinsurance": 6895,
+      "loans": 1591,
+      "cash": 1415,
+      "assets": 14535,
+      "liabilities": 14882,
+      "open": 4235,
+      "unlisted": 2171,
+      "gap": -347,
+      "headroom": 1717,
+      "threshold": 0.24902102973168963
+    },
+    {
+      "year": 2024,
+      "investments": 5757,
+      "insurance": 360,
+      "reinsurance": 4939,
+      "loans": 1511,
+      "cash": 2356,
+      "assets": 14923,
+      "liabilities": 14971,
+      "open": 4970,
+      "unlisted": 2507,
+      "gap": -48,
+      "headroom": 2415,
+      "threshold": 0.488965377606803
+    }
+  ],
+  "asisa": "https://www.asisa.org.za/media-releases/life-insurers-settled-941-of-all-death-claims-in-2025/",
+  "funeral": [
+    {
+      "year": 2024,
+      "paid": 530045,
+      "value_bn": 7.3,
+      "rate": 0.947,
+      "average": 13772.415549623145
+    },
+    {
+      "year": 2025,
+      "paid": 579296,
+      "value_bn": 9.6,
+      "rate": 0.932,
+      "average": 16571.83892172568
+    }
+  ],
+  "bank": "https://www.standardbank.co.za/static_file/Campaigns/Studio/online2023/GMS-23597/GMS-23597_27_SMS_TG7C.pdf",
+  "member": [
+    [
+      6000,
+      24,
+      25
+    ],
+    [
+      10000,
+      39,
+      41
+    ],
+    [
+      20000,
+      80,
+      84
+    ]
+  ],
+  "vintage": [
+    {
+      "week": 1,
+      "start": "2026-01-04",
+      "release": "January",
+      "early": 0.8945992059673239,
+      "july": 0.8984494225469957,
+      "revision_pp": 0.38502165796717724,
+      "estimated": 9519.281692057848,
+      "predicted": 10640.834050109306,
+      "revised": 9560.251207739115,
+      "later_expected": 10640.834050109306
+    },
+    {
+      "week": 2,
+      "start": "2026-01-11",
+      "release": "January",
+      "early": 0.9280565619382941,
+      "july": 0.9314616947616072,
+      "revision_pp": 0.34051328233131173,
+      "estimated": 9244.371940657496,
+      "predicted": 9961.000568058209,
+      "revised": 9278.290470644832,
+      "later_expected": 9961.000568058209
+    },
+    {
+      "week": 3,
+      "start": "2026-01-18",
+      "release": "January",
+      "early": 0.8988518774013371,
+      "july": 0.9033061711144525,
+      "revision_pp": 0.44542937131154536,
+      "estimated": 8745.866310596466,
+      "predicted": 9730.041768262825,
+      "revised": 8789.20677447319,
+      "later_expected": 9730.041768262825
+    },
+    {
+      "week": 4,
+      "start": "2026-01-25",
+      "release": "January",
+      "early": 0.9549020783592795,
+      "july": 0.9623372471466636,
+      "revision_pp": 0.7435168787384039,
+      "estimated": 9130.439967513084,
+      "predicted": 9561.650534053795,
+      "revised": 9201.532453119755,
+      "later_expected": 9561.650534053795
+    },
+    {
+      "week": 5,
+      "start": "2026-02-01",
+      "release": "February",
+      "early": 0.9714835618862259,
+      "july": 0.9753873387382809,
+      "revision_pp": 0.39037768520550076,
+      "estimated": 9510.611734807491,
+      "predicted": 9789.781431135852,
+      "revised": 9548.828856945038,
+      "later_expected": 9789.781431135852
+    },
+    {
+      "week": 6,
+      "start": "2026-02-08",
+      "release": "February",
+      "early": 0.9264289528413222,
+      "july": 0.9293062180983889,
+      "revision_pp": 0.28772652570666635,
+      "estimated": 9165.819990515709,
+      "predicted": 9893.710642790782,
+      "revised": 9194.286820411682,
+      "later_expected": 9893.710642790782
+    },
+    {
+      "week": 7,
+      "start": "2026-02-15",
+      "release": "February",
+      "early": 0.9169137883570062,
+      "july": 0.9221948044741076,
+      "revision_pp": 0.5281016117101411,
+      "estimated": 8816.769058585167,
+      "predicted": 9615.701247533538,
+      "revised": 8867.549731850624,
+      "later_expected": 9615.701247533538
+    },
+    {
+      "week": 8,
+      "start": "2026-02-22",
+      "release": "February",
+      "early": 0.899920263843774,
+      "july": 0.9076727052473355,
+      "revision_pp": 0.7752441403561461,
+      "estimated": 8611.989538639784,
+      "predicted": 9569.72510192839,
+      "revised": 8686.178271740675,
+      "later_expected": 9569.72510192839
+    },
+    {
+      "week": 9,
+      "start": "2026-03-01",
+      "release": "March",
+      "early": 0.9458923179412334,
+      "july": 0.9484650052623164,
+      "revision_pp": 0.2572687321082956,
+      "estimated": 9400.418461322784,
+      "predicted": 9938.148648657083,
+      "revised": 9425.986210346222,
+      "later_expected": 9938.148648657083
+    },
+    {
+      "week": 10,
+      "start": "2026-03-08",
+      "release": "March",
+      "early": 0.9283994233628552,
+      "july": 0.9315210312989068,
+      "revision_pp": 0.31216079360516513,
+      "estimated": 9278.17982840538,
+      "predicted": 9993.737172733143,
+      "revised": 9309.376357674599,
+      "later_expected": 9993.737172733143
+    },
+    {
+      "week": 11,
+      "start": "2026-03-15",
+      "release": "March",
+      "early": 0.938436846780488,
+      "july": 0.9431233804272483,
+      "revision_pp": 0.46865336467603047,
+      "estimated": 9122.8900026232,
+      "predicted": 9721.368074922955,
+      "revised": 9168.449521198869,
+      "later_expected": 9721.368074922955
+    },
+    {
+      "week": 12,
+      "start": "2026-03-22",
+      "release": "March",
+      "early": 0.9292874995256425,
+      "july": 0.9341608460423548,
+      "revision_pp": 0.487334651671234,
+      "estimated": 8939.055559232831,
+      "predicted": 9619.257295288915,
+      "revised": 8985.933533266187,
+      "later_expected": 9619.257295288915
+    },
+    {
+      "week": 13,
+      "start": "2026-03-29",
+      "release": "April",
+      "early": 0.9546375587373898,
+      "july": 0.9567818739559932,
+      "revision_pp": 0.21443152186034764,
+      "estimated": 9422.4040350914,
+      "predicted": 9870.137570905483,
+      "revised": 9443.568721294403,
+      "later_expected": 9870.137570905483
+    },
+    {
+      "week": 14,
+      "start": "2026-04-05",
+      "release": "April",
+      "early": 0.91139376270495,
+      "july": 0.9145216373204791,
+      "revision_pp": 0.31278746155291026,
+      "estimated": 9354.00851085782,
+      "predicted": 10263.410716237302,
+      "revised": 9386.111172705889,
+      "later_expected": 10263.410716237302
+    },
+    {
+      "week": 15,
+      "start": "2026-04-12",
+      "release": "April",
+      "early": 0.8943224165763126,
+      "july": 0.8988147617427679,
+      "revision_pp": 0.4492345166455247,
+      "estimated": 9029.490670502186,
+      "predicted": 10096.460183866697,
+      "revised": 9074.847454607487,
+      "later_expected": 10096.460183866697
+    },
+    {
+      "week": 16,
+      "start": "2026-04-19",
+      "release": "April",
+      "early": 0.9171680367114474,
+      "july": 0.9213535902002145,
+      "revision_pp": 0.41855534887670354,
+      "estimated": 9211.41545844078,
+      "predicted": 10043.323676508373,
+      "revised": 9253.452326893806,
+      "later_expected": 10043.323676508373
+    },
+    {
+      "week": 17,
+      "start": "2026-04-26",
+      "release": "April",
+      "early": 0.9986600796939785,
+      "july": 1.0058323860254392,
+      "revision_pp": 0.7172306331460709,
+      "estimated": 10226.172577142715,
+      "predicted": 10239.893217997002,
+      "revised": 10299.616228103638,
+      "later_expected": 10239.893217997002
+    },
+    {
+      "week": 18,
+      "start": "2026-05-03",
+      "release": "May",
+      "early": 0.9774446311162648,
+      "july": 0.9802835935105447,
+      "revision_pp": 0.28389623942799425,
+      "estimated": 10547.230302631855,
+      "predicted": 10790.616641463026,
+      "revised": 10577.86445748806,
+      "later_expected": 10790.616641463026
+    },
+    {
+      "week": 19,
+      "start": "2026-05-10",
+      "release": "May",
+      "early": 0.9767607055310263,
+      "july": 0.9795996567158539,
+      "revision_pp": 0.2838951184827576,
+      "estimated": 10675.457754194736,
+      "predicted": 10929.45047209993,
+      "revised": 10706.48593056202,
+      "later_expected": 10929.45047209993
+    },
+    {
+      "week": 20,
+      "start": "2026-05-17",
+      "release": "May",
+      "early": 0.9451056524177562,
+      "july": 0.9486434293350895,
+      "revision_pp": 0.35377769173332574,
+      "estimated": 10434.995320543647,
+      "predicted": 11041.0886802433,
+      "revised": 10474.05622921884,
+      "later_expected": 11041.0886802433
+    },
+    {
+      "week": 21,
+      "start": "2026-05-24",
+      "release": "May",
+      "early": 0.9585263414475963,
+      "july": 0.9623830901362923,
+      "revision_pp": 0.385674868869601,
+      "estimated": 10562.356418043375,
+      "predicted": 11019.37000718392,
+      "revised": 10604.855358868837,
+      "later_expected": 11019.37000718392
+    },
+    {
+      "week": 22,
+      "start": "2026-05-31",
+      "release": "June",
+      "early": 0.9451861221872315,
+      "july": 0.9464305465757373,
+      "revision_pp": 0.12444243885058048,
+      "estimated": 11041.486789494753,
+      "predicted": 11681.812216988465,
+      "revised": 11056.023921519518,
+      "later_expected": 11681.812216988465
+    },
+    {
+      "week": 23,
+      "start": "2026-06-07",
+      "release": "June",
+      "early": 0.9487457536429598,
+      "july": 0.9502954400150219,
+      "revision_pp": 0.1549686372062098,
+      "estimated": 11609.586774647236,
+      "predicted": 12236.77337165322,
+      "revised": 11628.5499355793,
+      "later_expected": 12236.77337165322
+    },
+    {
+      "week": 24,
+      "start": "2026-06-14",
+      "release": "June",
+      "early": 0.9082337648350645,
+      "july": 0.9105219425653844,
+      "revision_pp": 0.22881777303199735,
+      "estimated": 11076.107684493065,
+      "predicted": 12195.216818992069,
+      "revised": 11104.012508034706,
+      "later_expected": 12195.216818992069
+    },
+    {
+      "week": 25,
+      "start": "2026-06-21",
+      "release": "June",
+      "early": 0.9098198068778911,
+      "july": 0.9123662085942175,
+      "revision_pp": 0.2546401716326363,
+      "estimated": 10869.744879081845,
+      "predicted": 11947.140298453292,
+      "revised": 10900.167097643018,
+      "later_expected": 11947.140298453292
+    }
+  ],
+  "checks": [
+    {
+      "basis": "gross",
+      "year": 2019,
+      "factor": 1.2947617904716189,
+      "forecast": 15122.81771270851,
+      "observed": 15083,
+      "error": 39.817712708509134
+    },
+    {
+      "basis": "gross",
+      "year": 2020,
+      "factor": 1.2938771883053408,
+      "forecast": 14411.204123344885,
+      "observed": 15577,
+      "error": -1165.7958766551146
+    },
+    {
+      "basis": "gross",
+      "year": 2021,
+      "factor": 1.314639358860196,
+      "forecast": 18874.277275155833,
+      "observed": 20381,
+      "error": -1506.7227248441668
+    },
+    {
+      "basis": "gross",
+      "year": 2022,
+      "factor": 1.336009190576822,
+      "forecast": 22102.936048902946,
+      "observed": 22914,
+      "error": -811.0639510970541
+    },
+    {
+      "basis": "gross",
+      "year": 2023,
+      "factor": 1.3453263029718212,
+      "forecast": 19411.71322558041,
+      "observed": 18856,
+      "error": 555.7132255804099
+    },
+    {
+      "basis": "net",
+      "year": 2019,
+      "factor": 1.2286288506185246,
+      "forecast": 12813.370283100592,
+      "observed": 12928,
+      "error": -114.62971689940787
+    },
+    {
+      "basis": "net",
+      "year": 2020,
+      "factor": 1.2315465282019955,
+      "forecast": 12777.295230095704,
+      "observed": 13571,
+      "error": -793.704769904296
+    },
+    {
+      "basis": "net",
+      "year": 2021,
+      "factor": 1.2475283410184645,
+      "forecast": 14991.548074018889,
+      "observed": 14723,
+      "error": 268.54807401888866
+    },
+    {
+      "basis": "net",
+      "year": 2022,
+      "factor": 1.243174448767834,
+      "forecast": 16046.895784695202,
+      "observed": 16441,
+      "error": -394.10421530479834
+    },
+    {
+      "basis": "net",
+      "year": 2023,
+      "factor": 1.2484581970290127,
+      "forecast": 16362.29313026224,
+      "observed": 16686,
+      "error": -323.7068697377599
+    }
+  ],
+  "count": 678305238.2344896,
+  "severity": 1621694761.7655106,
+  "earnings": [
+    {
+      "year": 2023.0,
+      "scope": "Group",
+      "revenue": 46882.0,
+      "expense": -37230.0,
+      "held": -6835.0,
+      "service": 2817.0,
+      "issued_finance": -1980.0,
+      "held_finance": -66.0,
+      "net": 771.0,
+      "margin": 0.0600870270039674,
+      "finance": -2046.0
+    },
+    {
+      "year": 2023.0,
+      "scope": "Shareholder",
+      "revenue": 36250.0,
+      "expense": -30015.0,
+      "held": -4240.0,
+      "service": 1995.0,
+      "issued_finance": -1512.0,
+      "held_finance": 646.0,
+      "net": 1129.0,
+      "margin": 0.0550344827586207,
+      "finance": -866.0
+    },
+    {
+      "year": 2023.0,
+      "scope": "Policyholder",
+      "revenue": 10632.0,
+      "expense": -7215.0,
+      "held": -2595.0,
+      "service": 822.0,
+      "issued_finance": -468.0,
+      "held_finance": -712.0,
+      "net": -358.0,
+      "margin": 0.077313769751693,
+      "finance": -1180.0
+    },
+    {
+      "year": 2024.0,
+      "scope": "Group",
+      "revenue": 52317.0,
+      "expense": -39980.0,
+      "held": -7825.0,
+      "service": 4512.0,
+      "issued_finance": -2647.0,
+      "held_finance": -235.0,
+      "net": 1630.0,
+      "margin": 0.0862434772636046,
+      "finance": -2882.0
+    },
+    {
+      "year": 2024.0,
+      "scope": "Shareholder",
+      "revenue": 39235.0,
+      "expense": -31753.0,
+      "held": -3785.0,
+      "service": 3697.0,
+      "issued_finance": -846.0,
+      "held_finance": 300.0,
+      "net": 3151.0,
+      "margin": 0.0942270931566204,
+      "finance": -546.0
+    },
+    {
+      "year": 2024.0,
+      "scope": "Policyholder",
+      "revenue": 13082.0,
+      "expense": -8227.0,
+      "held": -4040.0,
+      "service": 815.0,
+      "issued_finance": -1801.0,
+      "held_finance": -535.0,
+      "net": -1521.0,
+      "margin": 0.0622993426081639,
+      "finance": -2336.0
+    }
+  ],
+  "capital_bounds": [
+    {
+      "year": 2023.0,
+      "available": 13700.0,
+      "required": 8800.0,
+      "reported_pct": 155.0,
+      "implied": 1.55681818181818,
+      "low": 1.54237288135593,
+      "high": 1.57142857142857,
+      "buffer": 940.0
+    },
+    {
+      "year": 2024.0,
+      "available": 15800.0,
+      "required": 9500.0,
+      "reported_pct": 166.0,
+      "implied": 1.66315789473684,
+      "low": 1.64921465968586,
+      "high": 1.67724867724868,
+      "buffer": 2025.0
+    }
+  ],
+  "funding": [
+    {
+      "year": 2021.0,
+      "assets": 2041346.0,
+      "accrued": 1854519.0,
+      "mortality": 49955.0,
+      "past_increases": 242750.0,
+      "future_increases": 140983.0,
+      "solvency": 459152.0,
+      "reserves": 892840.0,
+      "before": 186827.0,
+      "after": -706013.0,
+      "reported_before": 110.1,
+      "reported_after": 74.3,
+      "basic": 1.10074148606728,
+      "full": 0.743021206911802,
+      "affordable": 0.209250257604946
+    },
+    {
+      "year": 2024.0,
+      "assets": 2343754.0,
+      "accrued": 1969521.0,
+      "mortality": 46106.0,
+      "past_increases": 242734.0,
+      "future_increases": 213171.0,
+      "solvency": 401040.0,
+      "reserves": 903051.0,
+      "before": 374233.0,
+      "after": -528818.0,
+      "reported_before": 119.0,
+      "reported_after": 81.6,
+      "basic": 1.19001219078141,
+      "full": 0.815907834512068,
+      "affordable": 0.414409595914295
+    }
+  ],
+  "csm": [
+    {
+      "item": "Opening",
+      "pv": 1922.0,
+      "risk": -446.0,
+      "csm": -2174.0,
+      "total": -698.0,
+      "running_csm": -2174.0
+    },
+    {
+      "item": "Current service",
+      "pv": 167.0,
+      "risk": 165.0,
+      "csm": 3421.0,
+      "total": 3753.0,
+      "running_csm": 1247.0
+    },
+    {
+      "item": "New contracts",
+      "pv": 2140.0,
+      "risk": -46.0,
+      "csm": -2094.0,
+      "total": 0.0,
+      "running_csm": -847.0
+    },
+    {
+      "item": "Revised estimates",
+      "pv": -1417.0,
+      "risk": 334.0,
+      "csm": 1083.0,
+      "total": 0.0,
+      "running_csm": 236.0
+    },
+    {
+      "item": "Past service",
+      "pv": -133.0,
+      "risk": 0.0,
+      "csm": 0.0,
+      "total": -133.0,
+      "running_csm": 236.0
+    },
+    {
+      "item": "Finance",
+      "pv": 114.0,
+      "risk": -9.0,
+      "csm": -239.0,
+      "total": -134.0,
+      "running_csm": -3.0
+    },
+    {
+      "item": "Cash flows",
+      "pv": -2766.0,
+      "risk": 0.0,
+      "csm": 0.0,
+      "total": -2766.0,
+      "running_csm": -3.0
+    },
+    {
+      "item": "Closing",
+      "pv": 27.0,
+      "risk": -2.0,
+      "csm": -3.0,
+      "total": 22.0,
+      "running_csm": null
+    }
+  ],
+  "contributions": [
+    {
+      "years": 10.0,
+      "gap": 528818.0,
+      "payroll": 442430.0,
+      "extra": 0.119525800691635
+    },
+    {
+      "years": 15.0,
+      "gap": 528818.0,
+      "payroll": 442430.0,
+      "extra": 0.0796838671277566
+    },
+    {
+      "years": 20.0,
+      "gap": 528818.0,
+      "payroll": 442430.0,
+      "extra": 0.0597629003458174
+    }
+  ]
+}

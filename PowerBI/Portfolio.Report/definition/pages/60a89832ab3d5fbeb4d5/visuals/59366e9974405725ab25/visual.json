@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "59366e9974405725ab25",
+  "position": {
+    "x": 42,
+    "y": 445,
+    "width": 1196,
+    "height": 245,
+    "z": 1,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Earnings"
+                    }
+                  },
+                  "Property": "Period"
+                }
+              },
+              "queryRef": "Earnings.Period",
+              "nativeQueryRef": "Period"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Earnings"
+                    }
+                  },
+                  "Property": "Service Rm"
+                }
+              },
+              "queryRef": "Earnings.Service Rm",
+              "nativeQueryRef": "Service Rm"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Earnings"
+                    }
+                  },
+                  "Property": "Finance Rm"
+                }
+              },
+              "queryRef": "Earnings.Finance Rm",
+              "nativeQueryRef": "Finance Rm"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Earnings"
+                    }
+                  },
+                  "Property": "Net Rm"
+                }
+              },
+              "queryRef": "Earnings.Net Rm",
+              "nativeQueryRef": "Net Rm"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Earnings"
+                    }
+                  },
+                  "Property": "Tie out Rm"
+                }
+              },
+              "queryRef": "Earnings.Tie out Rm",
+              "nativeQueryRef": "Tie out Rm"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
