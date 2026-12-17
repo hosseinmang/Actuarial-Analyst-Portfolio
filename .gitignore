@@ -5,3 +5,8 @@ __pycache__/
 .Rhistory
 .RData
 *.log
+tmp/
+.venv/
+.Rproj.user/
+.DS_Store
+Thumbs.db
