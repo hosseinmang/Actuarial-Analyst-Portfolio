@@ -9,7 +9,7 @@ OUT = ROOT / "results"
 
 def write(name, records):
     with (OUT/name).open("w", newline="") as f:
-        writer = csv.DictWriter(f, fieldnames=list(records[0]))
+        writer = csv.DictWriter(f, fieldnames=list(records[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(records)
 

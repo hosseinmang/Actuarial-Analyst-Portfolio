@@ -1,0 +1,30 @@
+name: Reproduce results
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: "4.4.1"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild R tables and checks
+        run: Rscript src/analysis.R
+      - name: Rebuild Python outputs and interactive page
+        run: python src/model.py > /dev/null
+      - name: Rebuild Power BI project
+        run: python src/bi.py
+      - name: Committed outputs match a fresh run
+        run: git diff --exit-code --stat
