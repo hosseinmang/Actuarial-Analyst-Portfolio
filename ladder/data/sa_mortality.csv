@@ -1,0 +1,1461 @@
+table,basis,age,duration,qx
+SA56-62,select,15,0,0.00131
+SA56-62,select,15,1,0.00134
+SA56-62,select,15,2,0.00138
+SA56-62,select,16,0,0.00131
+SA56-62,select,16,1,0.00135
+SA56-62,select,16,2,0.00138
+SA56-62,select,17,0,0.00132
+SA56-62,select,17,1,0.00135
+SA56-62,select,17,2,0.00138
+SA56-62,select,18,0,0.00132
+SA56-62,select,18,1,0.00135
+SA56-62,select,18,2,0.00138
+SA56-62,select,19,0,0.00132
+SA56-62,select,19,1,0.00135
+SA56-62,select,19,2,0.00139
+SA56-62,select,20,0,0.00132
+SA56-62,select,20,1,0.00136
+SA56-62,select,20,2,0.00139
+SA56-62,select,21,0,0.00133
+SA56-62,select,21,1,0.00136
+SA56-62,select,21,2,0.0014
+SA56-62,select,22,0,0.00133
+SA56-62,select,22,1,0.00137
+SA56-62,select,22,2,0.00141
+SA56-62,select,23,0,0.00134
+SA56-62,select,23,1,0.00138
+SA56-62,select,23,2,0.00142
+SA56-62,select,24,0,0.00135
+SA56-62,select,24,1,0.00139
+SA56-62,select,24,2,0.00143
+SA56-62,select,25,0,0.00136
+SA56-62,select,25,1,0.0014
+SA56-62,select,25,2,0.00145
+SA56-62,select,26,0,0.00137
+SA56-62,select,26,1,0.00142
+SA56-62,select,26,2,0.00148
+SA56-62,select,27,0,0.00139
+SA56-62,select,27,1,0.00145
+SA56-62,select,27,2,0.0015
+SA56-62,select,28,0,0.00142
+SA56-62,select,28,1,0.00147
+SA56-62,select,28,2,0.00153
+SA56-62,select,29,0,0.00144
+SA56-62,select,29,1,0.0015
+SA56-62,select,29,2,0.00158
+SA56-62,select,30,0,0.00147
+SA56-62,select,30,1,0.00155
+SA56-62,select,30,2,0.00164
+SA56-62,select,31,0,0.00152
+SA56-62,select,31,1,0.0016
+SA56-62,select,31,2,0.0017
+SA56-62,select,32,0,0.00157
+SA56-62,select,32,1,0.00166
+SA56-62,select,32,2,0.00177
+SA56-62,select,33,0,0.00162
+SA56-62,select,33,1,0.00172
+SA56-62,select,33,2,0.00186
+SA56-62,select,34,0,0.00168
+SA56-62,select,34,1,0.0018
+SA56-62,select,34,2,0.00197
+SA56-62,select,35,0,0.00175
+SA56-62,select,35,1,0.00189
+SA56-62,select,35,2,0.00208
+SA56-62,select,36,0,0.00183
+SA56-62,select,36,1,0.00199
+SA56-62,select,36,2,0.00223
+SA56-62,select,37,0,0.00191
+SA56-62,select,37,1,0.00211
+SA56-62,select,37,2,0.0024
+SA56-62,select,38,0,0.00201
+SA56-62,select,38,1,0.00225
+SA56-62,select,38,2,0.00258
+SA56-62,select,39,0,0.00212
+SA56-62,select,39,1,0.0024
+SA56-62,select,39,2,0.0028
+SA56-62,select,40,0,0.00224
+SA56-62,select,40,1,0.00257
+SA56-62,select,40,2,0.00304
+SA56-62,select,41,0,0.00237
+SA56-62,select,41,1,0.00276
+SA56-62,select,41,2,0.00332
+SA56-62,select,42,0,0.00252
+SA56-62,select,42,1,0.00298
+SA56-62,select,42,2,0.00362
+SA56-62,select,43,0,0.00269
+SA56-62,select,43,1,0.00322
+SA56-62,select,43,2,0.00395
+SA56-62,select,44,0,0.00287
+SA56-62,select,44,1,0.00348
+SA56-62,select,44,2,0.00433
+SA56-62,select,45,0,0.00307
+SA56-62,select,45,1,0.00377
+SA56-62,select,45,2,0.00473
+SA56-62,select,46,0,0.00329
+SA56-62,select,46,1,0.00409
+SA56-62,select,46,2,0.00517
+SA56-62,select,47,0,0.00353
+SA56-62,select,47,1,0.00443
+SA56-62,select,47,2,0.00565
+SA56-62,select,48,0,0.00378
+SA56-62,select,48,1,0.0048
+SA56-62,select,48,2,0.00616
+SA56-62,select,49,0,0.00406
+SA56-62,select,49,1,0.0052
+SA56-62,select,49,2,0.00672
+SA56-62,select,50,0,0.00435
+SA56-62,select,50,1,0.00563
+SA56-62,select,50,2,0.00732
+SA56-62,select,51,0,0.00467
+SA56-62,select,51,1,0.00609
+SA56-62,select,51,2,0.00797
+SA56-62,select,52,0,0.00501
+SA56-62,select,52,1,0.00659
+SA56-62,select,52,2,0.00867
+SA56-62,select,53,0,0.00538
+SA56-62,select,53,1,0.00713
+SA56-62,select,53,2,0.00942
+SA56-62,select,54,0,0.00577
+SA56-62,select,54,1,0.0077
+SA56-62,select,54,2,0.01024
+SA56-62,select,55,0,0.00619
+SA56-62,select,55,1,0.00833
+SA56-62,select,55,2,0.01112
+SA56-62,select,56,0,0.00665
+SA56-62,select,56,1,0.009
+SA56-62,select,56,2,0.01207
+SA56-62,select,57,0,0.00714
+SA56-62,select,57,1,0.00973
+SA56-62,select,57,2,0.0131
+SA56-62,select,58,0,0.00767
+SA56-62,select,58,1,0.01052
+SA56-62,select,58,2,0.01421
+SA56-62,select,59,0,0.00824
+SA56-62,select,59,1,0.01136
+SA56-62,select,59,2,0.01541
+SA56-62,select,60,0,0.00885
+SA56-62,select,60,1,0.01227
+SA56-62,select,60,2,0.01671
+SA56-62,select,61,0,0.00951
+SA56-62,select,61,1,0.01326
+SA56-62,select,61,2,0.01812
+SA56-62,select,62,0,0.01022
+SA56-62,select,62,1,0.01433
+SA56-62,select,62,2,0.01965
+SA56-62,select,63,0,0.01099
+SA56-62,select,63,1,0.01549
+SA56-62,select,63,2,0.0213
+SA56-62,select,64,0,0.01183
+SA56-62,select,64,1,0.01674
+SA56-62,select,64,2,0.02309
+SA56-62,select,65,0,0.01273
+SA56-62,select,65,1,0.01809
+SA56-62,select,65,2,0.02504
+SA56-62,select,66,0,0.0137
+SA56-62,select,66,1,0.01957
+SA56-62,select,66,2,0.02714
+SA56-62,select,67,0,0.01476
+SA56-62,select,67,1,0.02116
+SA56-62,select,67,2,0.02942
+SA56-62,select,68,0,0.0159
+SA56-62,select,68,1,0.02289
+SA56-62,select,68,2,0.03188
+SA56-62,select,69,0,0.01714
+SA56-62,select,69,1,0.02475
+SA56-62,select,69,2,0.03455
+SA56-62,select,70,0,0.01847
+SA56-62,select,70,1,0.02676
+SA56-62,select,70,2,0.03744
+SA56-62,select,71,0,0.01991
+SA56-62,select,71,1,0.02894
+SA56-62,select,71,2,0.04057
+SA56-62,select,72,0,0.02147
+SA56-62,select,72,1,0.0313
+SA56-62,select,72,2,0.04395
+SA56-62,select,73,0,0.02316
+SA56-62,select,73,1,0.03385
+SA56-62,select,73,2,0.04759
+SA56-62,select,74,0,0.02498
+SA56-62,select,74,1,0.0366
+SA56-62,select,74,2,0.05153
+SA56-62,select,75,0,0.02694
+SA56-62,select,75,1,0.03957
+SA56-62,select,75,2,0.05578
+SA56-62,select,76,0,0.02906
+SA56-62,select,76,1,0.04277
+SA56-62,select,76,2,0.06035
+SA56-62,select,77,0,0.03134
+SA56-62,select,77,1,0.04622
+SA56-62,select,77,2,0.06529
+SA56-62,select,78,0,0.0338
+SA56-62,select,78,1,0.04994
+SA56-62,select,78,2,0.07058
+SA56-62,select,79,0,0.03645
+SA56-62,select,79,1,0.05393
+SA56-62,select,79,2,0.07628
+SA56-62,select,80,0,0.03929
+SA56-62,select,80,1,0.05822
+SA56-62,select,80,2,0.08239
+SA56-62,ultimate,15,,0.00142
+SA56-62,ultimate,16,,0.00142
+SA56-62,ultimate,17,,0.00143
+SA56-62,ultimate,18,,0.00143
+SA56-62,ultimate,19,,0.00143
+SA56-62,ultimate,20,,0.00143
+SA56-62,ultimate,21,,0.00144
+SA56-62,ultimate,22,,0.00144
+SA56-62,ultimate,23,,0.00145
+SA56-62,ultimate,24,,0.00146
+SA56-62,ultimate,25,,0.00147
+SA56-62,ultimate,26,,0.00148
+SA56-62,ultimate,27,,0.0015
+SA56-62,ultimate,28,,0.00153
+SA56-62,ultimate,29,,0.00156
+SA56-62,ultimate,30,,0.00159
+SA56-62,ultimate,31,,0.00164
+SA56-62,ultimate,32,,0.0017
+SA56-62,ultimate,33,,0.00177
+SA56-62,ultimate,34,,0.00186
+SA56-62,ultimate,35,,0.00197
+SA56-62,ultimate,36,,0.0021
+SA56-62,ultimate,37,,0.00225
+SA56-62,ultimate,38,,0.00244
+SA56-62,ultimate,39,,0.00266
+SA56-62,ultimate,40,,0.00291
+SA56-62,ultimate,41,,0.0032
+SA56-62,ultimate,42,,0.00353
+SA56-62,ultimate,43,,0.00391
+SA56-62,ultimate,44,,0.00433
+SA56-62,ultimate,45,,0.00479
+SA56-62,ultimate,46,,0.00531
+SA56-62,ultimate,47,,0.00587
+SA56-62,ultimate,48,,0.00649
+SA56-62,ultimate,49,,0.00716
+SA56-62,ultimate,50,,0.00788
+SA56-62,ultimate,51,,0.00867
+SA56-62,ultimate,52,,0.00951
+SA56-62,ultimate,53,,0.01043
+SA56-62,ultimate,54,,0.01142
+SA56-62,ultimate,55,,0.01249
+SA56-62,ultimate,56,,0.01365
+SA56-62,ultimate,57,,0.0149
+SA56-62,ultimate,58,,0.01625
+SA56-62,ultimate,59,,0.01772
+SA56-62,ultimate,60,,0.0193
+SA56-62,ultimate,61,,0.02102
+SA56-62,ultimate,62,,0.02288
+SA56-62,ultimate,63,,0.02489
+SA56-62,ultimate,64,,0.02707
+SA56-62,ultimate,65,,0.02944
+SA56-62,ultimate,66,,0.03201
+SA56-62,ultimate,67,,0.03479
+SA56-62,ultimate,68,,0.03781
+SA56-62,ultimate,69,,0.04108
+SA56-62,ultimate,70,,0.04462
+SA56-62,ultimate,71,,0.04845
+SA56-62,ultimate,72,,0.0526
+SA56-62,ultimate,73,,0.05709
+SA56-62,ultimate,74,,0.06195
+SA56-62,ultimate,75,,0.0672
+SA56-62,ultimate,76,,0.07286
+SA56-62,ultimate,77,,0.07898
+SA56-62,ultimate,78,,0.08556
+SA56-62,ultimate,79,,0.09266
+SA56-62,ultimate,80,,0.10029
+SA56-62,ultimate,81,,0.10849
+SA56-62,ultimate,82,,0.11729
+SA56-62,ultimate,83,,0.12671
+SA56-62,ultimate,84,,0.1368
+SA56-62,ultimate,85,,0.14757
+SA56-62,ultimate,86,,0.15906
+SA56-62,ultimate,87,,0.17129
+SA56-62,ultimate,88,,0.18428
+SA56-62,ultimate,89,,0.19806
+SA56-62,ultimate,90,,0.21263
+SA56-62,ultimate,91,,0.22801
+SA56-62,ultimate,92,,0.24421
+SA56-62,ultimate,93,,0.26122
+SA56-62,ultimate,94,,0.27904
+SA56-62,ultimate,95,,0.29764
+SA56-62,ultimate,96,,0.31702
+SA56-62,ultimate,97,,0.33713
+SA56-62,ultimate,98,,0.35795
+SA56-62,ultimate,99,,0.37941
+SA56-62,ultimate,100,,0.40148
+SA56-62,ultimate,101,,0.42408
+SA56-62,ultimate,102,,0.44715
+SA56-62,ultimate,103,,0.4706
+SA56-62,ultimate,104,,0.49436
+SA56-62,ultimate,105,,0.51834
+SA56-62,ultimate,106,,0.54245
+SA56-62,ultimate,107,,0.56659
+SA56-62,ultimate,108,,0.59069
+SA56-62,ultimate,109,,0.61463
+SA56-62,ultimate,110,,0.63833
+SA56-62,ultimate,111,,0.66172
+SA56-62,ultimate,112,,0.6847
+SA56-62,ultimate,113,,0.7072
+SA56-62,ultimate,114,,0.72917
+SA72-77,select,15,0,0.00054
+SA72-77,select,15,1,0.00086
+SA72-77,select,15,2,0.00128
+SA72-77,select,16,0,0.00085
+SA72-77,select,16,1,0.00127
+SA72-77,select,16,2,0.00171
+SA72-77,select,17,0,0.00126
+SA72-77,select,17,1,0.00169
+SA72-77,select,17,2,0.00204
+SA72-77,select,18,0,0.00168
+SA72-77,select,18,1,0.00202
+SA72-77,select,18,2,0.0022
+SA72-77,select,19,0,0.00201
+SA72-77,select,19,1,0.00219
+SA72-77,select,19,2,0.00218
+SA72-77,select,20,0,0.00218
+SA72-77,select,20,1,0.00217
+SA72-77,select,20,2,0.00203
+SA72-77,select,21,0,0.00216
+SA72-77,select,21,1,0.00201
+SA72-77,select,21,2,0.0018
+SA72-77,select,22,0,0.00199
+SA72-77,select,22,1,0.00178
+SA72-77,select,22,2,0.00156
+SA72-77,select,23,0,0.00176
+SA72-77,select,23,1,0.00154
+SA72-77,select,23,2,0.00136
+SA72-77,select,24,0,0.00152
+SA72-77,select,24,1,0.00134
+SA72-77,select,24,2,0.00123
+SA72-77,select,25,0,0.00132
+SA72-77,select,25,1,0.0012
+SA72-77,select,25,2,0.00115
+SA72-77,select,26,0,0.00118
+SA72-77,select,26,1,0.00112
+SA72-77,select,26,2,0.00114
+SA72-77,select,27,0,0.0011
+SA72-77,select,27,1,0.0011
+SA72-77,select,27,2,0.00116
+SA72-77,select,28,0,0.00108
+SA72-77,select,28,1,0.00113
+SA72-77,select,28,2,0.00123
+SA72-77,select,29,0,0.0011
+SA72-77,select,29,1,0.00118
+SA72-77,select,29,2,0.0013
+SA72-77,select,30,0,0.00116
+SA72-77,select,30,1,0.00125
+SA72-77,select,30,2,0.0014
+SA72-77,select,31,0,0.00121
+SA72-77,select,31,1,0.00133
+SA72-77,select,31,2,0.00151
+SA72-77,select,32,0,0.00129
+SA72-77,select,32,1,0.00142
+SA72-77,select,32,2,0.00163
+SA72-77,select,33,0,0.00137
+SA72-77,select,33,1,0.00153
+SA72-77,select,33,2,0.00177
+SA72-77,select,34,0,0.00147
+SA72-77,select,34,1,0.00165
+SA72-77,select,34,2,0.00192
+SA72-77,select,35,0,0.00157
+SA72-77,select,35,1,0.00177
+SA72-77,select,35,2,0.00209
+SA72-77,select,36,0,0.00168
+SA72-77,select,36,1,0.00191
+SA72-77,select,36,2,0.00226
+SA72-77,select,37,0,0.00181
+SA72-77,select,37,1,0.00206
+SA72-77,select,37,2,0.00246
+SA72-77,select,38,0,0.00194
+SA72-77,select,38,1,0.00222
+SA72-77,select,38,2,0.00267
+SA72-77,select,39,0,0.00208
+SA72-77,select,39,1,0.00239
+SA72-77,select,39,2,0.0029
+SA72-77,select,40,0,0.00223
+SA72-77,select,40,1,0.00258
+SA72-77,select,40,2,0.00314
+SA72-77,select,41,0,0.00239
+SA72-77,select,41,1,0.00278
+SA72-77,select,41,2,0.00341
+SA72-77,select,42,0,0.00256
+SA72-77,select,42,1,0.003
+SA72-77,select,42,2,0.00371
+SA72-77,select,43,0,0.00275
+SA72-77,select,43,1,0.00323
+SA72-77,select,43,2,0.00402
+SA72-77,select,44,0,0.00295
+SA72-77,select,44,1,0.00348
+SA72-77,select,44,2,0.00437
+SA72-77,select,45,0,0.00316
+SA72-77,select,45,1,0.00375
+SA72-77,select,45,2,0.00474
+SA72-77,select,46,0,0.00339
+SA72-77,select,46,1,0.00404
+SA72-77,select,46,2,0.00515
+SA72-77,select,47,0,0.00364
+SA72-77,select,47,1,0.00436
+SA72-77,select,47,2,0.00558
+SA72-77,select,48,0,0.00391
+SA72-77,select,48,1,0.0047
+SA72-77,select,48,2,0.00606
+SA72-77,select,49,0,0.00419
+SA72-77,select,49,1,0.00506
+SA72-77,select,49,2,0.00658
+SA72-77,select,50,0,0.00449
+SA72-77,select,50,1,0.00546
+SA72-77,select,50,2,0.00714
+SA72-77,select,51,0,0.00482
+SA72-77,select,51,1,0.00588
+SA72-77,select,51,2,0.00775
+SA72-77,select,52,0,0.00517
+SA72-77,select,52,1,0.00633
+SA72-77,select,52,2,0.00841
+SA72-77,select,53,0,0.00554
+SA72-77,select,53,1,0.00683
+SA72-77,select,53,2,0.00912
+SA72-77,select,54,0,0.00594
+SA72-77,select,54,1,0.00735
+SA72-77,select,54,2,0.0099
+SA72-77,select,55,0,0.00637
+SA72-77,select,55,1,0.00792
+SA72-77,select,55,2,0.01074
+SA72-77,select,56,0,0.00684
+SA72-77,select,56,1,0.00854
+SA72-77,select,56,2,0.01165
+SA72-77,select,57,0,0.00733
+SA72-77,select,57,1,0.0092
+SA72-77,select,57,2,0.01264
+SA72-77,select,58,0,0.00786
+SA72-77,select,58,1,0.00991
+SA72-77,select,58,2,0.01371
+SA72-77,select,59,0,0.00843
+SA72-77,select,59,1,0.01067
+SA72-77,select,59,2,0.01487
+SA72-77,select,60,0,0.00904
+SA72-77,select,60,1,0.0115
+SA72-77,select,60,2,0.01613
+SA72-77,select,61,0,0.00969
+SA72-77,select,61,1,0.01238
+SA72-77,select,61,2,0.01749
+SA72-77,select,62,0,0.01039
+SA72-77,select,62,1,0.01334
+SA72-77,select,62,2,0.01896
+SA72-77,select,63,0,0.01114
+SA72-77,select,63,1,0.01436
+SA72-77,select,63,2,0.02056
+SA72-77,select,64,0,0.01194
+SA72-77,select,64,1,0.01547
+SA72-77,select,64,2,0.02229
+SA72-77,select,65,0,0.0128
+SA72-77,select,65,1,0.01665
+SA72-77,select,65,2,0.02415
+SA72-77,select,66,0,0.01372
+SA72-77,select,66,1,0.01793
+SA72-77,select,66,2,0.02617
+SA72-77,select,67,0,0.01471
+SA72-77,select,67,1,0.0193
+SA72-77,select,67,2,0.02836
+SA72-77,select,68,0,0.01576
+SA72-77,select,68,1,0.02078
+SA72-77,select,68,2,0.03072
+SA72-77,select,69,0,0.01689
+SA72-77,select,69,1,0.02236
+SA72-77,select,69,2,0.03327
+SA72-77,select,70,0,0.0181
+SA72-77,select,70,1,0.02407
+SA72-77,select,70,2,0.03603
+SA72-77,select,71,0,0.0194
+SA72-77,select,71,1,0.0259
+SA72-77,select,71,2,0.039
+SA72-77,select,72,0,0.02078
+SA72-77,select,72,1,0.02786
+SA72-77,select,72,2,0.04221
+SA72-77,select,73,0,0.02226
+SA72-77,select,73,1,0.02997
+SA72-77,select,73,2,0.04567
+SA72-77,select,74,0,0.02385
+SA72-77,select,74,1,0.03224
+SA72-77,select,74,2,0.0494
+SA72-77,select,75,0,0.02554
+SA72-77,select,75,1,0.03467
+SA72-77,select,75,2,0.05341
+SA72-77,select,76,0,0.02735
+SA72-77,select,76,1,0.03727
+SA72-77,select,76,2,0.05774
+SA72-77,select,77,0,0.02929
+SA72-77,select,77,1,0.04007
+SA72-77,select,77,2,0.06239
+SA72-77,select,78,0,0.03136
+SA72-77,select,78,1,0.04306
+SA72-77,select,78,2,0.06738
+SA72-77,select,79,0,0.03356
+SA72-77,select,79,1,0.04626
+SA72-77,select,79,2,0.07275
+SA72-77,select,80,0,0.03592
+SA72-77,select,80,1,0.0497
+SA72-77,select,80,2,0.07851
+SA72-77,ultimate,15,,0.00057
+SA72-77,ultimate,16,,0.00816
+SA72-77,ultimate,17,,0.0013
+SA72-77,ultimate,18,,0.00172
+SA72-77,ultimate,19,,0.00206
+SA72-77,ultimate,20,,0.00223
+SA72-77,ultimate,21,,0.00221
+SA72-77,ultimate,22,,0.00205
+SA72-77,ultimate,23,,0.00183
+SA72-77,ultimate,24,,0.00159
+SA72-77,ultimate,25,,0.0014
+SA72-77,ultimate,26,,0.00127
+SA72-77,ultimate,27,,0.0012
+SA72-77,ultimate,28,,0.00118
+SA72-77,ultimate,29,,0.00122
+SA72-77,ultimate,30,,0.00128
+SA72-77,ultimate,31,,0.00138
+SA72-77,ultimate,32,,0.00149
+SA72-77,ultimate,33,,0.00163
+SA72-77,ultimate,34,,0.00178
+SA72-77,ultimate,35,,0.00195
+SA72-77,ultimate,36,,0.00213
+SA72-77,ultimate,37,,0.00234
+SA72-77,ultimate,38,,0.00256
+SA72-77,ultimate,39,,0.00281
+SA72-77,ultimate,40,,0.00307
+SA72-77,ultimate,41,,0.00337
+SA72-77,ultimate,42,,0.00369
+SA72-77,ultimate,43,,0.00404
+SA72-77,ultimate,44,,0.00443
+SA72-77,ultimate,45,,0.00486
+SA72-77,ultimate,46,,0.00532
+SA72-77,ultimate,47,,0.00583
+SA72-77,ultimate,48,,0.00639
+SA72-77,ultimate,49,,0.007
+SA72-77,ultimate,50,,0.00767
+SA72-77,ultimate,51,,0.0084
+SA72-77,ultimate,52,,0.0092
+SA72-77,ultimate,53,,0.01007
+SA72-77,ultimate,54,,0.01103
+SA72-77,ultimate,55,,0.01208
+SA72-77,ultimate,56,,0.01323
+SA72-77,ultimate,57,,0.01448
+SA72-77,ultimate,58,,0.01585
+SA72-77,ultimate,59,,0.01735
+SA72-77,ultimate,60,,0.01899
+SA72-77,ultimate,61,,0.02078
+SA72-77,ultimate,62,,0.02273
+SA72-77,ultimate,63,,0.02487
+SA72-77,ultimate,64,,0.02719
+SA72-77,ultimate,65,,0.02973
+SA72-77,ultimate,66,,0.0325
+SA72-77,ultimate,67,,0.03551
+SA72-77,ultimate,68,,0.0388
+SA72-77,ultimate,69,,0.04237
+SA72-77,ultimate,70,,0.04626
+SA72-77,ultimate,71,,0.05049
+SA72-77,ultimate,72,,0.05508
+SA72-77,ultimate,73,,0.06005
+SA72-77,ultimate,74,,0.06546
+SA72-77,ultimate,75,,0.0713
+SA72-77,ultimate,76,,0.07763
+SA72-77,ultimate,77,,0.08447
+SA72-77,ultimate,78,,0.09185
+SA72-77,ultimate,79,,0.0998
+SA72-77,ultimate,80,,0.10837
+SA72-77,ultimate,81,,0.11756
+SA72-77,ultimate,82,,0.12743
+SA72-77,ultimate,83,,0.138
+SA72-77,ultimate,84,,0.14929
+SA72-77,ultimate,85,,0.16134
+SA72-77,ultimate,86,,0.17416
+SA72-77,ultimate,87,,0.18776
+SA72-77,ultimate,88,,0.20219
+SA72-77,ultimate,89,,0.2174
+SA72-77,ultimate,90,,0.23343
+SA72-77,ultimate,91,,0.25027
+SA72-77,ultimate,92,,0.2679
+SA72-77,ultimate,93,,0.28629
+SA72-77,ultimate,94,,0.30542
+SA72-77,ultimate,95,,0.32525
+SA72-77,ultimate,96,,0.34572
+SA72-77,ultimate,97,,0.36678
+SA72-77,ultimate,98,,0.38836
+SA72-77,ultimate,99,,0.41039
+SA72-77,ultimate,100,,0.43279
+SA72-77,ultimate,101,,0.45546
+SA72-77,ultimate,102,,0.47832
+SA72-77,ultimate,103,,0.50127
+SA72-77,ultimate,104,,0.52421
+SA72-77,ultimate,105,,0.54706
+SA72-77,ultimate,106,,0.5697
+SA72-77,ultimate,107,,0.59206
+SA72-77,ultimate,108,,0.61405
+SA72-77,ultimate,109,,0.63557
+SA72-77,ultimate,110,,0.65657
+SA72-77,ultimate,111,,0.67698
+SA72-77,ultimate,112,,0.69673
+SA72-77,ultimate,113,,0.71578
+SA72-77,ultimate,114,,0.73409
+SA85-90 light,select,15,0,0.00089
+SA85-90 light,select,15,1,0.00113
+SA85-90 light,select,15,2,0.00137
+SA85-90 light,select,16,0,0.00113
+SA85-90 light,select,16,1,0.00137
+SA85-90 light,select,16,2,0.00162
+SA85-90 light,select,17,0,0.00137
+SA85-90 light,select,17,1,0.00162
+SA85-90 light,select,17,2,0.00188
+SA85-90 light,select,18,0,0.00162
+SA85-90 light,select,18,1,0.00188
+SA85-90 light,select,18,2,0.00215
+SA85-90 light,select,19,0,0.00188
+SA85-90 light,select,19,1,0.00215
+SA85-90 light,select,19,2,0.00235
+SA85-90 light,select,20,0,0.00215
+SA85-90 light,select,20,1,0.00235
+SA85-90 light,select,20,2,0.0024
+SA85-90 light,select,21,0,0.00235
+SA85-90 light,select,21,1,0.0024
+SA85-90 light,select,21,2,0.00232
+SA85-90 light,select,22,0,0.0024
+SA85-90 light,select,22,1,0.00232
+SA85-90 light,select,22,2,0.00218
+SA85-90 light,select,23,0,0.00232
+SA85-90 light,select,23,1,0.00218
+SA85-90 light,select,23,2,0.00201
+SA85-90 light,select,24,0,0.00218
+SA85-90 light,select,24,1,0.00201
+SA85-90 light,select,24,2,0.00186
+SA85-90 light,select,25,0,0.00201
+SA85-90 light,select,25,1,0.00186
+SA85-90 light,select,25,2,0.00177
+SA85-90 light,select,26,0,0.00186
+SA85-90 light,select,26,1,0.00177
+SA85-90 light,select,26,2,0.0017
+SA85-90 light,select,27,0,0.00177
+SA85-90 light,select,27,1,0.0017
+SA85-90 light,select,27,2,0.00167
+SA85-90 light,select,28,0,0.0017
+SA85-90 light,select,28,1,0.00167
+SA85-90 light,select,28,2,0.00165
+SA85-90 light,select,29,0,0.00167
+SA85-90 light,select,29,1,0.00165
+SA85-90 light,select,29,2,0.00165
+SA85-90 light,select,30,0,0.00165
+SA85-90 light,select,30,1,0.00165
+SA85-90 light,select,30,2,0.00168
+SA85-90 light,select,31,0,0.00165
+SA85-90 light,select,31,1,0.00168
+SA85-90 light,select,31,2,0.00173
+SA85-90 light,select,32,0,0.00168
+SA85-90 light,select,32,1,0.00173
+SA85-90 light,select,32,2,0.00179
+SA85-90 light,select,33,0,0.00173
+SA85-90 light,select,33,1,0.00179
+SA85-90 light,select,33,2,0.00187
+SA85-90 light,select,34,0,0.00179
+SA85-90 light,select,34,1,0.00187
+SA85-90 light,select,34,2,0.00197
+SA85-90 light,select,35,0,0.00187
+SA85-90 light,select,35,1,0.00197
+SA85-90 light,select,35,2,0.00208
+SA85-90 light,select,36,0,0.00197
+SA85-90 light,select,36,1,0.00208
+SA85-90 light,select,36,2,0.0022
+SA85-90 light,select,37,0,0.00208
+SA85-90 light,select,37,1,0.0022
+SA85-90 light,select,37,2,0.00235
+SA85-90 light,select,38,0,0.0022
+SA85-90 light,select,38,1,0.00235
+SA85-90 light,select,38,2,0.0025
+SA85-90 light,select,39,0,0.00235
+SA85-90 light,select,39,1,0.0025
+SA85-90 light,select,39,2,0.00266
+SA85-90 light,select,40,0,0.0025
+SA85-90 light,select,40,1,0.00266
+SA85-90 light,select,40,2,0.00284
+SA85-90 light,select,41,0,0.00264
+SA85-90 light,select,41,1,0.00284
+SA85-90 light,select,41,2,0.00304
+SA85-90 light,select,42,0,0.00281
+SA85-90 light,select,42,1,0.00304
+SA85-90 light,select,42,2,0.00327
+SA85-90 light,select,43,0,0.003
+SA85-90 light,select,43,1,0.00327
+SA85-90 light,select,43,2,0.00352
+SA85-90 light,select,44,0,0.00321
+SA85-90 light,select,44,1,0.00352
+SA85-90 light,select,44,2,0.0038
+SA85-90 light,select,45,0,0.00344
+SA85-90 light,select,45,1,0.0038
+SA85-90 light,select,45,2,0.00411
+SA85-90 light,select,46,0,0.0037
+SA85-90 light,select,46,1,0.00411
+SA85-90 light,select,46,2,0.00445
+SA85-90 light,select,47,0,0.00398
+SA85-90 light,select,47,1,0.00445
+SA85-90 light,select,47,2,0.00482
+SA85-90 light,select,48,0,0.00429
+SA85-90 light,select,48,1,0.00482
+SA85-90 light,select,48,2,0.00523
+SA85-90 light,select,49,0,0.00462
+SA85-90 light,select,49,1,0.00523
+SA85-90 light,select,49,2,0.00566
+SA85-90 light,select,50,0,0.00498
+SA85-90 light,select,50,1,0.00566
+SA85-90 light,select,50,2,0.00612
+SA85-90 light,select,51,0,0.00536
+SA85-90 light,select,51,1,0.00612
+SA85-90 light,select,51,2,0.00662
+SA85-90 light,select,52,0,0.00577
+SA85-90 light,select,52,1,0.00662
+SA85-90 light,select,52,2,0.00716
+SA85-90 light,select,53,0,0.0062
+SA85-90 light,select,53,1,0.00716
+SA85-90 light,select,53,2,0.00774
+SA85-90 light,select,54,0,0.00666
+SA85-90 light,select,54,1,0.00774
+SA85-90 light,select,54,2,0.00836
+SA85-90 light,select,55,0,0.00715
+SA85-90 light,select,55,1,0.00836
+SA85-90 light,select,55,2,0.00905
+SA85-90 light,select,56,0,0.00768
+SA85-90 light,select,56,1,0.00905
+SA85-90 light,select,56,2,0.00979
+SA85-90 light,select,57,0,0.00825
+SA85-90 light,select,57,1,0.00979
+SA85-90 light,select,57,2,0.0106
+SA85-90 light,select,58,0,0.00887
+SA85-90 light,select,58,1,0.0106
+SA85-90 light,select,58,2,0.01148
+SA85-90 light,select,59,0,0.00953
+SA85-90 light,select,59,1,0.01148
+SA85-90 light,select,59,2,0.01243
+SA85-90 light,select,60,0,0.01024
+SA85-90 light,select,60,1,0.01243
+SA85-90 light,select,60,2,0.01346
+SA85-90 light,select,61,0,0.01101
+SA85-90 light,select,61,1,0.01346
+SA85-90 light,select,61,2,0.01458
+SA85-90 light,select,62,0,0.01183
+SA85-90 light,select,62,1,0.01458
+SA85-90 light,select,62,2,0.01577
+SA85-90 light,select,63,0,0.0127
+SA85-90 light,select,63,1,0.01577
+SA85-90 light,select,63,2,0.01706
+SA85-90 light,select,64,0,0.01362
+SA85-90 light,select,64,1,0.01706
+SA85-90 light,select,64,2,0.01843
+SA85-90 light,select,65,0,0.01459
+SA85-90 light,select,65,1,0.01843
+SA85-90 light,select,65,2,0.01989
+SA85-90 light,select,66,0,0.01562
+SA85-90 light,select,66,1,0.01989
+SA85-90 light,select,66,2,0.02144
+SA85-90 light,select,67,0,0.01668
+SA85-90 light,select,67,1,0.02144
+SA85-90 light,select,67,2,0.02307
+SA85-90 light,select,68,0,0.0178
+SA85-90 light,select,68,1,0.02307
+SA85-90 light,select,68,2,0.0248
+SA85-90 light,select,69,0,0.01895
+SA85-90 light,select,69,1,0.0248
+SA85-90 light,select,69,2,0.02661
+SA85-90 light,select,70,0,0.02013
+SA85-90 light,select,70,1,0.02661
+SA85-90 light,select,70,2,0.02851
+SA85-90 light,select,71,0,0.02134
+SA85-90 light,select,71,1,0.02851
+SA85-90 light,select,71,2,0.03049
+SA85-90 light,select,72,0,0.02258
+SA85-90 light,select,72,1,0.03049
+SA85-90 light,select,72,2,0.03256
+SA85-90 light,select,73,0,0.02383
+SA85-90 light,select,73,1,0.03256
+SA85-90 light,select,73,2,0.03473
+SA85-90 light,select,74,0,0.02509
+SA85-90 light,select,74,1,0.03473
+SA85-90 light,select,74,2,0.03703
+SA85-90 light,select,75,0,0.02637
+SA85-90 light,select,75,1,0.03703
+SA85-90 light,select,75,2,0.03947
+SA85-90 light,select,76,0,0.02768
+SA85-90 light,select,76,1,0.03947
+SA85-90 light,select,76,2,0.04206
+SA85-90 light,select,77,0,0.02902
+SA85-90 light,select,77,1,0.04206
+SA85-90 light,select,77,2,0.04482
+SA85-90 light,select,78,0,0.03039
+SA85-90 light,select,78,1,0.04482
+SA85-90 light,select,78,2,0.04776
+SA85-90 light,select,79,0,0.03179
+SA85-90 light,select,79,1,0.04776
+SA85-90 light,select,79,2,0.05087
+SA85-90 light,select,80,0,0.03321
+SA85-90 light,select,80,1,0.05087
+SA85-90 light,select,80,2,0.05418
+SA85-90 light,ultimate,15,,0.00089
+SA85-90 light,ultimate,16,,0.00113
+SA85-90 light,ultimate,17,,0.00137
+SA85-90 light,ultimate,18,,0.00162
+SA85-90 light,ultimate,19,,0.00188
+SA85-90 light,ultimate,20,,0.00215
+SA85-90 light,ultimate,21,,0.00235
+SA85-90 light,ultimate,22,,0.0024
+SA85-90 light,ultimate,23,,0.00232
+SA85-90 light,ultimate,24,,0.00218
+SA85-90 light,ultimate,25,,0.00201
+SA85-90 light,ultimate,26,,0.00186
+SA85-90 light,ultimate,27,,0.00177
+SA85-90 light,ultimate,28,,0.0017
+SA85-90 light,ultimate,29,,0.00167
+SA85-90 light,ultimate,30,,0.00165
+SA85-90 light,ultimate,31,,0.00165
+SA85-90 light,ultimate,32,,0.00168
+SA85-90 light,ultimate,33,,0.00173
+SA85-90 light,ultimate,34,,0.00179
+SA85-90 light,ultimate,35,,0.00187
+SA85-90 light,ultimate,36,,0.00197
+SA85-90 light,ultimate,37,,0.00208
+SA85-90 light,ultimate,38,,0.0022
+SA85-90 light,ultimate,39,,0.00235
+SA85-90 light,ultimate,40,,0.00252
+SA85-90 light,ultimate,41,,0.00271
+SA85-90 light,ultimate,42,,0.00292
+SA85-90 light,ultimate,43,,0.00317
+SA85-90 light,ultimate,44,,0.00345
+SA85-90 light,ultimate,45,,0.00376
+SA85-90 light,ultimate,46,,0.00411
+SA85-90 light,ultimate,47,,0.00451
+SA85-90 light,ultimate,48,,0.00494
+SA85-90 light,ultimate,49,,0.00542
+SA85-90 light,ultimate,50,,0.00595
+SA85-90 light,ultimate,51,,0.00653
+SA85-90 light,ultimate,52,,0.00716
+SA85-90 light,ultimate,53,,0.00785
+SA85-90 light,ultimate,54,,0.00861
+SA85-90 light,ultimate,55,,0.00943
+SA85-90 light,ultimate,56,,0.01034
+SA85-90 light,ultimate,57,,0.01135
+SA85-90 light,ultimate,58,,0.01246
+SA85-90 light,ultimate,59,,0.01369
+SA85-90 light,ultimate,60,,0.01505
+SA85-90 light,ultimate,61,,0.01655
+SA85-90 light,ultimate,62,,0.01821
+SA85-90 light,ultimate,63,,0.02003
+SA85-90 light,ultimate,64,,0.02203
+SA85-90 light,ultimate,65,,0.02421
+SA85-90 light,ultimate,66,,0.0266
+SA85-90 light,ultimate,67,,0.02919
+SA85-90 light,ultimate,68,,0.03201
+SA85-90 light,ultimate,69,,0.03506
+SA85-90 light,ultimate,70,,0.03836
+SA85-90 light,ultimate,71,,0.04191
+SA85-90 light,ultimate,72,,0.04574
+SA85-90 light,ultimate,73,,0.04984
+SA85-90 light,ultimate,74,,0.05425
+SA85-90 light,ultimate,75,,0.05901
+SA85-90 light,ultimate,76,,0.06418
+SA85-90 light,ultimate,77,,0.06981
+SA85-90 light,ultimate,78,,0.07595
+SA85-90 light,ultimate,79,,0.08266
+SA85-90 light,ultimate,80,,0.09
+SA85-90 light,ultimate,81,,0.09802
+SA85-90 light,ultimate,82,,0.10677
+SA85-90 light,ultimate,83,,0.11632
+SA85-90 light,ultimate,84,,0.1267
+SA85-90 light,ultimate,85,,0.13799
+SA85-90 light,ultimate,86,,0.15023
+SA85-90 light,ultimate,87,,0.16348
+SA85-90 light,ultimate,88,,0.17779
+SA85-90 light,ultimate,89,,0.19321
+SA85-90 light,ultimate,90,,0.20959
+SA85-90 light,ultimate,91,,0.22714
+SA85-90 light,ultimate,92,,0.24593
+SA85-90 light,ultimate,93,,0.26598
+SA85-90 light,ultimate,94,,0.28734
+SA85-90 light,ultimate,95,,0.31003
+SA85-90 light,ultimate,96,,0.33405
+SA85-90 light,ultimate,97,,0.35941
+SA85-90 light,ultimate,98,,0.38609
+SA85-90 light,ultimate,99,,0.41404
+SA85-90 light,ultimate,100,,0.4432
+SA85-90 light,ultimate,101,,0.47348
+SA85-90 light,ultimate,102,,0.50476
+SA85-90 light,ultimate,103,,0.53691
+SA85-90 light,ultimate,104,,0.56973
+SA85-90 heavy,select,15,0,0.00189
+SA85-90 heavy,select,15,1,0.0024
+SA85-90 heavy,select,15,2,0.00295
+SA85-90 heavy,select,16,0,0.0024
+SA85-90 heavy,select,16,1,0.00295
+SA85-90 heavy,select,16,2,0.0033
+SA85-90 heavy,select,17,0,0.00295
+SA85-90 heavy,select,17,1,0.0033
+SA85-90 heavy,select,17,2,0.00335
+SA85-90 heavy,select,18,0,0.0033
+SA85-90 heavy,select,18,1,0.00335
+SA85-90 heavy,select,18,2,0.00365
+SA85-90 heavy,select,19,0,0.00335
+SA85-90 heavy,select,19,1,0.00302
+SA85-90 heavy,select,19,2,0.00421
+SA85-90 heavy,select,20,0,0.00302
+SA85-90 heavy,select,20,1,0.00291
+SA85-90 heavy,select,20,2,0.00468
+SA85-90 heavy,select,21,0,0.00283
+SA85-90 heavy,select,21,1,0.0033
+SA85-90 heavy,select,21,2,0.00492
+SA85-90 heavy,select,22,0,0.00318
+SA85-90 heavy,select,22,1,0.00354
+SA85-90 heavy,select,22,2,0.00487
+SA85-90 heavy,select,23,0,0.00337
+SA85-90 heavy,select,23,1,0.00358
+SA85-90 heavy,select,23,2,0.00451
+SA85-90 heavy,select,24,0,0.00337
+SA85-90 heavy,select,24,1,0.00338
+SA85-90 heavy,select,24,2,0.00425
+SA85-90 heavy,select,25,0,0.00315
+SA85-90 heavy,select,25,1,0.00324
+SA85-90 heavy,select,25,2,0.0041
+SA85-90 heavy,select,26,0,0.00299
+SA85-90 heavy,select,26,1,0.00319
+SA85-90 heavy,select,26,2,0.004
+SA85-90 heavy,select,27,0,0.00292
+SA85-90 heavy,select,27,1,0.00317
+SA85-90 heavy,select,27,2,0.00394
+SA85-90 heavy,select,28,0,0.00287
+SA85-90 heavy,select,28,1,0.00318
+SA85-90 heavy,select,28,2,0.00392
+SA85-90 heavy,select,29,0,0.00285
+SA85-90 heavy,select,29,1,0.00322
+SA85-90 heavy,select,29,2,0.00393
+SA85-90 heavy,select,30,0,0.00286
+SA85-90 heavy,select,30,1,0.00329
+SA85-90 heavy,select,30,2,0.00397
+SA85-90 heavy,select,31,0,0.00289
+SA85-90 heavy,select,31,1,0.00338
+SA85-90 heavy,select,31,2,0.00405
+SA85-90 heavy,select,32,0,0.00295
+SA85-90 heavy,select,32,1,0.0035
+SA85-90 heavy,select,32,2,0.00414
+SA85-90 heavy,select,33,0,0.00303
+SA85-90 heavy,select,33,1,0.00364
+SA85-90 heavy,select,33,2,0.00426
+SA85-90 heavy,select,34,0,0.00313
+SA85-90 heavy,select,34,1,0.00381
+SA85-90 heavy,select,34,2,0.00439
+SA85-90 heavy,select,35,0,0.00324
+SA85-90 heavy,select,35,1,0.00399
+SA85-90 heavy,select,35,2,0.00454
+SA85-90 heavy,select,36,0,0.00337
+SA85-90 heavy,select,36,1,0.00419
+SA85-90 heavy,select,36,2,0.0047
+SA85-90 heavy,select,37,0,0.00351
+SA85-90 heavy,select,37,1,0.00441
+SA85-90 heavy,select,37,2,0.00487
+SA85-90 heavy,select,38,0,0.00367
+SA85-90 heavy,select,38,1,0.00464
+SA85-90 heavy,select,38,2,0.00505
+SA85-90 heavy,select,39,0,0.00383
+SA85-90 heavy,select,39,1,0.00487
+SA85-90 heavy,select,39,2,0.00522
+SA85-90 heavy,select,40,0,0.004
+SA85-90 heavy,select,40,1,0.00512
+SA85-90 heavy,select,40,2,0.0054
+SA85-90 heavy,select,41,0,0.00417
+SA85-90 heavy,select,41,1,0.00537
+SA85-90 heavy,select,41,2,0.00557
+SA85-90 heavy,select,42,0,0.00434
+SA85-90 heavy,select,42,1,0.00562
+SA85-90 heavy,select,42,2,0.00573
+SA85-90 heavy,select,43,0,0.00451
+SA85-90 heavy,select,43,1,0.00586
+SA85-90 heavy,select,43,2,0.00666
+SA85-90 heavy,select,44,0,0.00468
+SA85-90 heavy,select,44,1,0.0061
+SA85-90 heavy,select,44,2,0.00687
+SA85-90 heavy,select,45,0,0.00484
+SA85-90 heavy,select,45,1,0.00638
+SA85-90 heavy,select,45,2,0.00718
+SA85-90 heavy,select,46,0,0.00503
+SA85-90 heavy,select,46,1,0.00676
+SA85-90 heavy,select,46,2,0.00762
+SA85-90 heavy,select,47,0,0.0053
+SA85-90 heavy,select,47,1,0.00728
+SA85-90 heavy,select,47,2,0.00817
+SA85-90 heavy,select,48,0,0.00567
+SA85-90 heavy,select,48,1,0.00791
+SA85-90 heavy,select,48,2,0.00882
+SA85-90 heavy,select,49,0,0.00613
+SA85-90 heavy,select,49,1,0.00865
+SA85-90 heavy,select,49,2,0.00956
+SA85-90 heavy,select,50,0,0.00667
+SA85-90 heavy,select,50,1,0.0095
+SA85-90 heavy,select,50,2,0.01038
+SA85-90 heavy,select,51,0,0.00728
+SA85-90 heavy,select,51,1,0.01045
+SA85-90 heavy,select,51,2,0.01126
+SA85-90 heavy,select,52,0,0.00796
+SA85-90 heavy,select,52,1,0.01148
+SA85-90 heavy,select,52,2,0.0122
+SA85-90 heavy,select,53,0,0.0087
+SA85-90 heavy,select,53,1,0.0122
+SA85-90 heavy,select,53,2,0.01325
+SA85-90 heavy,select,54,0,0.00949
+SA85-90 heavy,select,54,1,0.01325
+SA85-90 heavy,select,54,2,0.01443
+SA85-90 heavy,select,55,0,0.01038
+SA85-90 heavy,select,55,1,0.01443
+SA85-90 heavy,select,55,2,0.01572
+SA85-90 heavy,select,56,0,0.01139
+SA85-90 heavy,select,56,1,0.01572
+SA85-90 heavy,select,56,2,0.01712
+SA85-90 heavy,select,57,0,0.0125
+SA85-90 heavy,select,57,1,0.01712
+SA85-90 heavy,select,57,2,0.01865
+SA85-90 heavy,select,58,0,0.01371
+SA85-90 heavy,select,58,1,0.01865
+SA85-90 heavy,select,58,2,0.02031
+SA85-90 heavy,select,59,0,0.01504
+SA85-90 heavy,select,59,1,0.02031
+SA85-90 heavy,select,59,2,0.02211
+SA85-90 heavy,select,60,0,0.01649
+SA85-90 heavy,select,60,1,0.02211
+SA85-90 heavy,select,60,2,0.02408
+SA85-90 heavy,select,61,0,0.01809
+SA85-90 heavy,select,61,1,0.02408
+SA85-90 heavy,select,61,2,0.02622
+SA85-90 heavy,select,62,0,0.01983
+SA85-90 heavy,select,62,1,0.02622
+SA85-90 heavy,select,62,2,0.02855
+SA85-90 heavy,select,63,0,0.02174
+SA85-90 heavy,select,63,1,0.02855
+SA85-90 heavy,select,63,2,0.03107
+SA85-90 heavy,select,64,0,0.02384
+SA85-90 heavy,select,64,1,0.03107
+SA85-90 heavy,select,64,2,0.03382
+SA85-90 heavy,select,65,0,0.02612
+SA85-90 heavy,select,65,1,0.03382
+SA85-90 heavy,select,65,2,0.03681
+SA85-90 heavy,select,66,0,0.02863
+SA85-90 heavy,select,66,1,0.03681
+SA85-90 heavy,select,66,2,0.04006
+SA85-90 heavy,select,67,0,0.03136
+SA85-90 heavy,select,67,1,0.04006
+SA85-90 heavy,select,67,2,0.04358
+SA85-90 heavy,select,68,0,0.03436
+SA85-90 heavy,select,68,1,0.04358
+SA85-90 heavy,select,68,2,0.04741
+SA85-90 heavy,select,69,0,0.03763
+SA85-90 heavy,select,69,1,0.04741
+SA85-90 heavy,select,69,2,0.05156
+SA85-90 heavy,select,70,0,0.04121
+SA85-90 heavy,select,70,1,0.05156
+SA85-90 heavy,select,70,2,0.05607
+SA85-90 heavy,select,71,0,0.04511
+SA85-90 heavy,select,71,1,0.05607
+SA85-90 heavy,select,71,2,0.06096
+SA85-90 heavy,select,72,0,0.04937
+SA85-90 heavy,select,72,1,0.06096
+SA85-90 heavy,select,72,2,0.06626
+SA85-90 heavy,select,73,0,0.05403
+SA85-90 heavy,select,73,1,0.06626
+SA85-90 heavy,select,73,2,0.07201
+SA85-90 heavy,select,74,0,0.0591
+SA85-90 heavy,select,74,1,0.07201
+SA85-90 heavy,select,74,2,0.07823
+SA85-90 heavy,select,75,0,0.06463
+SA85-90 heavy,select,75,1,0.07823
+SA85-90 heavy,select,75,2,0.08496
+SA85-90 heavy,select,76,0,0.07066
+SA85-90 heavy,select,76,1,0.08496
+SA85-90 heavy,select,76,2,0.09224
+SA85-90 heavy,select,77,0,0.07723
+SA85-90 heavy,select,77,1,0.09224
+SA85-90 heavy,select,77,2,0.10012
+SA85-90 heavy,select,78,0,0.08437
+SA85-90 heavy,select,78,1,0.10012
+SA85-90 heavy,select,78,2,0.10862
+SA85-90 heavy,select,79,0,0.09214
+SA85-90 heavy,select,79,1,0.10862
+SA85-90 heavy,select,79,2,0.1178
+SA85-90 heavy,select,80,0,0.10059
+SA85-90 heavy,select,80,1,0.1178
+SA85-90 heavy,select,80,2,0.12769
+SA85-90 heavy,ultimate,15,,0.00189
+SA85-90 heavy,ultimate,16,,0.0024
+SA85-90 heavy,ultimate,17,,0.00295
+SA85-90 heavy,ultimate,18,,0.0033
+SA85-90 heavy,ultimate,19,,0.00368
+SA85-90 heavy,ultimate,20,,0.00416
+SA85-90 heavy,ultimate,21,,0.0048
+SA85-90 heavy,ultimate,22,,0.00533
+SA85-90 heavy,ultimate,23,,0.0056
+SA85-90 heavy,ultimate,24,,0.00555
+SA85-90 heavy,ultimate,25,,0.00514
+SA85-90 heavy,ultimate,26,,0.00484
+SA85-90 heavy,ultimate,27,,0.00467
+SA85-90 heavy,ultimate,28,,0.00456
+SA85-90 heavy,ultimate,29,,0.00449
+SA85-90 heavy,ultimate,30,,0.00446
+SA85-90 heavy,ultimate,31,,0.00447
+SA85-90 heavy,ultimate,32,,0.00452
+SA85-90 heavy,ultimate,33,,0.0046
+SA85-90 heavy,ultimate,34,,0.00471
+SA85-90 heavy,ultimate,35,,0.00484
+SA85-90 heavy,ultimate,36,,0.00499
+SA85-90 heavy,ultimate,37,,0.00516
+SA85-90 heavy,ultimate,38,,0.00534
+SA85-90 heavy,ultimate,39,,0.00553
+SA85-90 heavy,ultimate,40,,0.00572
+SA85-90 heavy,ultimate,41,,0.00592
+SA85-90 heavy,ultimate,42,,0.00612
+SA85-90 heavy,ultimate,43,,0.00631
+SA85-90 heavy,ultimate,44,,0.00649
+SA85-90 heavy,ultimate,45,,0.00666
+SA85-90 heavy,ultimate,46,,0.00687
+SA85-90 heavy,ultimate,47,,0.00718
+SA85-90 heavy,ultimate,48,,0.00762
+SA85-90 heavy,ultimate,49,,0.00817
+SA85-90 heavy,ultimate,50,,0.00882
+SA85-90 heavy,ultimate,51,,0.00956
+SA85-90 heavy,ultimate,52,,0.01038
+SA85-90 heavy,ultimate,53,,0.01126
+SA85-90 heavy,ultimate,54,,0.0122
+SA85-90 heavy,ultimate,55,,0.01325
+SA85-90 heavy,ultimate,56,,0.01443
+SA85-90 heavy,ultimate,57,,0.01572
+SA85-90 heavy,ultimate,58,,0.01712
+SA85-90 heavy,ultimate,59,,0.01865
+SA85-90 heavy,ultimate,60,,0.02031
+SA85-90 heavy,ultimate,61,,0.02211
+SA85-90 heavy,ultimate,62,,0.02408
+SA85-90 heavy,ultimate,63,,0.02622
+SA85-90 heavy,ultimate,64,,0.02855
+SA85-90 heavy,ultimate,65,,0.03107
+SA85-90 heavy,ultimate,66,,0.03382
+SA85-90 heavy,ultimate,67,,0.03681
+SA85-90 heavy,ultimate,68,,0.04006
+SA85-90 heavy,ultimate,69,,0.04358
+SA85-90 heavy,ultimate,70,,0.04741
+SA85-90 heavy,ultimate,71,,0.05156
+SA85-90 heavy,ultimate,72,,0.05607
+SA85-90 heavy,ultimate,73,,0.06096
+SA85-90 heavy,ultimate,74,,0.06626
+SA85-90 heavy,ultimate,75,,0.07201
+SA85-90 heavy,ultimate,76,,0.07823
+SA85-90 heavy,ultimate,77,,0.08496
+SA85-90 heavy,ultimate,78,,0.09224
+SA85-90 heavy,ultimate,79,,0.10012
+SA85-90 heavy,ultimate,80,,0.10862
+SA85-90 heavy,ultimate,81,,0.1178
+SA85-90 heavy,ultimate,82,,0.12769
+SA85-90 heavy,ultimate,83,,0.13835
+SA85-90 heavy,ultimate,84,,0.14982
+SA85-90 heavy,ultimate,85,,0.16215
+SA85-90 heavy,ultimate,86,,0.17538
+SA85-90 heavy,ultimate,87,,0.18957
+SA85-90 heavy,ultimate,88,,0.20476
+SA85-90 heavy,ultimate,89,,0.22099
+SA85-90 heavy,ultimate,90,,0.2383
+SA85-90 heavy,ultimate,91,,0.25674
+SA85-90 heavy,ultimate,92,,0.27632
+SA85-90 heavy,ultimate,93,,0.29708
+SA85-90 heavy,ultimate,94,,0.31903
+SA85-90 heavy,ultimate,95,,0.34218
+SA85-90 heavy,ultimate,96,,0.36651
+SA85-90 heavy,ultimate,97,,0.39201
+SA85-90 heavy,ultimate,98,,0.41864
+SA85-90 heavy,ultimate,99,,0.44634
+SA85-90 heavy,ultimate,100,,0.47503
+SA85-90 heavy,ultimate,101,,0.50461
+SA85-90 heavy,ultimate,102,,0.53496
+SA85-90 heavy,ultimate,103,,0.56592
+SA85-90 heavy,ultimate,104,,0.59733
+SA85-90,select,15,0,0.00189
+SA85-90,select,15,1,0.0024
+SA85-90,select,15,2,0.00295
+SA85-90,select,16,0,0.0024
+SA85-90,select,16,1,0.00295
+SA85-90,select,16,2,0.0033
+SA85-90,select,17,0,0.00295
+SA85-90,select,17,1,0.0033
+SA85-90,select,17,2,0.00335
+SA85-90,select,18,0,0.0033
+SA85-90,select,18,1,0.00335
+SA85-90,select,18,2,0.00302
+SA85-90,select,19,0,0.00335
+SA85-90,select,19,1,0.00302
+SA85-90,select,19,2,0.00283
+SA85-90,select,20,0,0.00302
+SA85-90,select,20,1,0.00283
+SA85-90,select,20,2,0.00266
+SA85-90,select,21,0,0.00283
+SA85-90,select,21,1,0.00266
+SA85-90,select,21,2,0.00251
+SA85-90,select,22,0,0.00266
+SA85-90,select,22,1,0.00251
+SA85-90,select,22,2,0.00239
+SA85-90,select,23,0,0.00251
+SA85-90,select,23,1,0.00239
+SA85-90,select,23,2,0.00228
+SA85-90,select,24,0,0.00239
+SA85-90,select,24,1,0.00228
+SA85-90,select,24,2,0.0022
+SA85-90,select,25,0,0.00228
+SA85-90,select,25,1,0.0022
+SA85-90,select,25,2,0.00213
+SA85-90,select,26,0,0.0022
+SA85-90,select,26,1,0.00213
+SA85-90,select,26,2,0.00208
+SA85-90,select,27,0,0.00213
+SA85-90,select,27,1,0.00208
+SA85-90,select,27,2,0.00205
+SA85-90,select,28,0,0.00208
+SA85-90,select,28,1,0.00205
+SA85-90,select,28,2,0.00204
+SA85-90,select,29,0,0.00205
+SA85-90,select,29,1,0.00204
+SA85-90,select,29,2,0.00205
+SA85-90,select,30,0,0.00204
+SA85-90,select,30,1,0.00205
+SA85-90,select,30,2,0.00208
+SA85-90,select,31,0,0.00205
+SA85-90,select,31,1,0.00208
+SA85-90,select,31,2,0.00212
+SA85-90,select,32,0,0.00208
+SA85-90,select,32,1,0.00212
+SA85-90,select,32,2,0.00217
+SA85-90,select,33,0,0.00212
+SA85-90,select,33,1,0.00217
+SA85-90,select,33,2,0.00225
+SA85-90,select,34,0,0.00217
+SA85-90,select,34,1,0.00225
+SA85-90,select,34,2,0.00233
+SA85-90,select,35,0,0.00225
+SA85-90,select,35,1,0.00233
+SA85-90,select,35,2,0.00244
+SA85-90,select,36,0,0.00233
+SA85-90,select,36,1,0.00244
+SA85-90,select,36,2,0.00256
+SA85-90,select,37,0,0.00244
+SA85-90,select,37,1,0.00256
+SA85-90,select,37,2,0.00272
+SA85-90,select,38,0,0.00256
+SA85-90,select,38,1,0.00272
+SA85-90,select,38,2,0.00285
+SA85-90,select,39,0,0.00266
+SA85-90,select,39,1,0.00285
+SA85-90,select,39,2,0.003
+SA85-90,select,40,0,0.00278
+SA85-90,select,40,1,0.003
+SA85-90,select,40,2,0.00317
+SA85-90,select,41,0,0.00291
+SA85-90,select,41,1,0.00317
+SA85-90,select,41,2,0.00337
+SA85-90,select,42,0,0.00307
+SA85-90,select,42,1,0.00337
+SA85-90,select,42,2,0.0036
+SA85-90,select,43,0,0.00325
+SA85-90,select,43,1,0.0036
+SA85-90,select,43,2,0.00385
+SA85-90,select,44,0,0.00345
+SA85-90,select,44,1,0.00385
+SA85-90,select,44,2,0.00413
+SA85-90,select,45,0,0.00367
+SA85-90,select,45,1,0.00413
+SA85-90,select,45,2,0.00444
+SA85-90,select,46,0,0.00392
+SA85-90,select,46,1,0.00444
+SA85-90,select,46,2,0.00478
+SA85-90,select,47,0,0.0042
+SA85-90,select,47,1,0.00478
+SA85-90,select,47,2,0.00516
+SA85-90,select,48,0,0.00451
+SA85-90,select,48,1,0.00516
+SA85-90,select,48,2,0.00557
+SA85-90,select,49,0,0.00484
+SA85-90,select,49,1,0.00557
+SA85-90,select,49,2,0.00601
+SA85-90,select,50,0,0.00519
+SA85-90,select,50,1,0.00601
+SA85-90,select,50,2,0.00649
+SA85-90,select,51,0,0.00558
+SA85-90,select,51,1,0.00649
+SA85-90,select,51,2,0.00701
+SA85-90,select,52,0,0.00599
+SA85-90,select,52,1,0.00701
+SA85-90,select,52,2,0.00756
+SA85-90,select,53,0,0.00643
+SA85-90,select,53,1,0.00756
+SA85-90,select,53,2,0.00815
+SA85-90,select,54,0,0.0069
+SA85-90,select,54,1,0.00815
+SA85-90,select,54,2,0.00879
+SA85-90,select,55,0,0.0074
+SA85-90,select,55,1,0.00879
+SA85-90,select,55,2,0.00948
+SA85-90,select,56,0,0.00793
+SA85-90,select,56,1,0.00948
+SA85-90,select,56,2,0.01024
+SA85-90,select,57,0,0.0085
+SA85-90,select,57,1,0.01024
+SA85-90,select,57,2,0.01106
+SA85-90,select,58,0,0.00912
+SA85-90,select,58,1,0.01106
+SA85-90,select,58,2,0.01195
+SA85-90,select,59,0,0.00978
+SA85-90,select,59,1,0.01195
+SA85-90,select,59,2,0.01292
+SA85-90,select,60,0,0.0105
+SA85-90,select,60,1,0.01292
+SA85-90,select,60,2,0.01397
+SA85-90,select,61,0,0.01127
+SA85-90,select,61,1,0.01397
+SA85-90,select,61,2,0.0151
+SA85-90,select,62,0,0.0121
+SA85-90,select,62,1,0.0151
+SA85-90,select,62,2,0.01633
+SA85-90,select,63,0,0.01298
+SA85-90,select,63,1,0.01633
+SA85-90,select,63,2,0.01765
+SA85-90,select,64,0,0.01393
+SA85-90,select,64,1,0.01765
+SA85-90,select,64,2,0.01906
+SA85-90,select,65,0,0.01493
+SA85-90,select,65,1,0.01906
+SA85-90,select,65,2,0.02056
+SA85-90,select,66,0,0.01598
+SA85-90,select,66,1,0.02056
+SA85-90,select,66,2,0.02217
+SA85-90,select,67,0,0.01709
+SA85-90,select,67,1,0.02217
+SA85-90,select,67,2,0.02387
+SA85-90,select,68,0,0.01826
+SA85-90,select,68,1,0.02387
+SA85-90,select,68,2,0.02567
+SA85-90,select,69,0,0.01947
+SA85-90,select,69,1,0.02567
+SA85-90,select,69,2,0.02757
+SA85-90,select,70,0,0.02073
+SA85-90,select,70,1,0.02757
+SA85-90,select,70,2,0.02956
+SA85-90,select,71,0,0.02203
+SA85-90,select,71,1,0.02956
+SA85-90,select,71,2,0.03165
+SA85-90,select,72,0,0.02336
+SA85-90,select,72,1,0.03165
+SA85-90,select,72,2,0.03385
+SA85-90,select,73,0,0.02473
+SA85-90,select,73,1,0.03385
+SA85-90,select,73,2,0.03618
+SA85-90,select,74,0,0.02613
+SA85-90,select,74,1,0.03618
+SA85-90,select,74,2,0.03865
+SA85-90,select,75,0,0.02757
+SA85-90,select,75,1,0.03865
+SA85-90,select,75,2,0.04128
+SA85-90,select,76,0,0.02907
+SA85-90,select,76,1,0.04128
+SA85-90,select,76,2,0.04408
+SA85-90,select,77,0,0.03062
+SA85-90,select,77,1,0.04408
+SA85-90,select,77,2,0.04708
+SA85-90,select,78,0,0.03222
+SA85-90,select,78,1,0.04708
+SA85-90,select,78,2,0.05027
+SA85-90,select,79,0,0.03388
+SA85-90,select,79,1,0.05027
+SA85-90,select,79,2,0.05367
+SA85-90,select,80,0,0.03559
+SA85-90,select,80,1,0.05367
+SA85-90,select,80,2,0.05728
+SA85-90,ultimate,15,,0.00189
+SA85-90,ultimate,16,,0.0024
+SA85-90,ultimate,17,,0.00295
+SA85-90,ultimate,18,,0.0033
+SA85-90,ultimate,19,,0.00335
+SA85-90,ultimate,20,,0.00302
+SA85-90,ultimate,21,,0.00283
+SA85-90,ultimate,22,,0.00266
+SA85-90,ultimate,23,,0.00251
+SA85-90,ultimate,24,,0.00239
+SA85-90,ultimate,25,,0.00228
+SA85-90,ultimate,26,,0.0022
+SA85-90,ultimate,27,,0.00213
+SA85-90,ultimate,28,,0.00208
+SA85-90,ultimate,29,,0.00205
+SA85-90,ultimate,30,,0.00204
+SA85-90,ultimate,31,,0.00205
+SA85-90,ultimate,32,,0.00208
+SA85-90,ultimate,33,,0.00212
+SA85-90,ultimate,34,,0.00217
+SA85-90,ultimate,35,,0.00225
+SA85-90,ultimate,36,,0.00233
+SA85-90,ultimate,37,,0.00244
+SA85-90,ultimate,38,,0.00256
+SA85-90,ultimate,39,,0.00272
+SA85-90,ultimate,40,,0.00286
+SA85-90,ultimate,41,,0.00304
+SA85-90,ultimate,42,,0.00325
+SA85-90,ultimate,43,,0.0035
+SA85-90,ultimate,44,,0.00377
+SA85-90,ultimate,45,,0.00408
+SA85-90,ultimate,46,,0.00443
+SA85-90,ultimate,47,,0.00482
+SA85-90,ultimate,48,,0.00526
+SA85-90,ultimate,49,,0.00574
+SA85-90,ultimate,50,,0.00628
+SA85-90,ultimate,51,,0.00686
+SA85-90,ultimate,52,,0.0075
+SA85-90,ultimate,53,,0.0082
+SA85-90,ultimate,54,,0.00896
+SA85-90,ultimate,55,,0.00979
+SA85-90,ultimate,56,,0.0107
+SA85-90,ultimate,57,,0.0117
+SA85-90,ultimate,58,,0.0128
+SA85-90,ultimate,59,,0.01401
+SA85-90,ultimate,60,,0.01536
+SA85-90,ultimate,61,,0.01684
+SA85-90,ultimate,62,,0.01847
+SA85-90,ultimate,63,,0.02027
+SA85-90,ultimate,64,,0.02224
+SA85-90,ultimate,65,,0.0244
+SA85-90,ultimate,66,,0.02675
+SA85-90,ultimate,67,,0.02932
+SA85-90,ultimate,68,,0.03211
+SA85-90,ultimate,69,,0.03513
+SA85-90,ultimate,70,,0.0384
+SA85-90,ultimate,71,,0.04192
+SA85-90,ultimate,72,,0.04572
+SA85-90,ultimate,73,,0.0498
+SA85-90,ultimate,74,,0.05419
+SA85-90,ultimate,75,,0.05894
+SA85-90,ultimate,76,,0.06411
+SA85-90,ultimate,77,,0.06974
+SA85-90,ultimate,78,,0.07588
+SA85-90,ultimate,79,,0.08259
+SA85-90,ultimate,80,,0.08992
+SA85-90,ultimate,81,,0.09792
+SA85-90,ultimate,82,,0.10664
+SA85-90,ultimate,83,,0.11613
+SA85-90,ultimate,84,,0.12645
+SA85-90,ultimate,85,,0.13764
+SA85-90,ultimate,86,,0.14976
+SA85-90,ultimate,87,,0.16286
+SA85-90,ultimate,88,,0.17699
+SA85-90,ultimate,89,,0.1922
+SA85-90,ultimate,90,,0.20842
+SA85-90,ultimate,91,,0.2258
+SA85-90,ultimate,92,,0.2444
+SA85-90,ultimate,93,,0.26425
+SA85-90,ultimate,94,,0.28538
+SA85-90,ultimate,95,,0.30784
+SA85-90,ultimate,96,,0.33161
+SA85-90,ultimate,97,,0.35671
+SA85-90,ultimate,98,,0.38311
+SA85-90,ultimate,99,,0.41078
+SA85-90,ultimate,100,,0.43966
+SA85-90,ultimate,101,,0.46966
+SA85-90,ultimate,102,,0.50067
+SA85-90,ultimate,103,,0.53255
+SA85-90,ultimate,104,,0.56513
