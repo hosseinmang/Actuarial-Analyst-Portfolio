@@ -10,6 +10,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: sudo apt-get update && sudo apt-get install -y r-base-core r-cran-mass r-cran-survival
-      - run: python lab/rebuild.py
-      - run: git diff --exit-code -- lab/out
+      - name: Run R models with recommended packages
+        run: docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/repo" -w /repo rocker/r-ver:4.4.1 Rscript lab/models.R
+      - name: Rebuild Python and SQL analyses and check all results
+        run: |
+          python lab/run.py
+          python lab/hedge.py
+          python lab/credit.py
+          python lab/report.py
+          python lab/test_lab.py
+          git diff --exit-code -- lab/out lab/index.html

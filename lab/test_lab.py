@@ -4,6 +4,7 @@ import zipfile
 from xml.etree import ElementTree as ET
 import run
 import hedge
+import credit
 
 
 class Controls(unittest.TestCase):
@@ -63,6 +64,22 @@ class Controls(unittest.TestCase):
             self.assertTrue(0<price<100/1.05 and -1<delta<0)
         with self.assertRaises(ValueError):
             hedge.put(100,100,1,.01,1)
+
+    def test_credit_origin(self):
+        rows = run.read(run.OUT/"bank.csv")
+        original = list(credit.predict(rows))
+        rows[-1]["change_pp"] = "33"
+        shocked = list(credit.predict(rows))
+        self.assertGreaterEqual(len(original),10)
+        self.assertTrue(all(int(r["train_end"])<int(r["year"]) for r in original))
+        self.assertEqual(original[-1]["forecast_pp"],shocked[-1]["forecast_pp"])
+        self.assertNotEqual(original[-1]["error_model"],shocked[-1]["error_model"])
+
+    def test_dashboard(self):
+        page = (run.HERE/"index.html").read_text(encoding="utf8")
+        embedded = json.loads(page.split("const data=",1)[1].split(", el=id",1)[0])
+        for name in ("pricing","scores","earnings","funding","capital","credit"):
+            self.assertEqual(embedded[name],run.read(run.OUT/(name+".csv")))
 
     def test_capital_excel(self):
         grid = list(run.stress(15800,9500))
