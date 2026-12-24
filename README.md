@@ -6,7 +6,21 @@
 
 How much can an insurer or pension fund conclude from its published accounts? These studies reproduce reported figures, test alternative assumptions and identify what a decision-maker would still need to know. Extract the ZIP and open **index.html** for interactive controls. The calculations work offline.
 
-## Seven decisions
+## Five projects from junior analyst to executive
+
+[Interactive dashboard](https://hosseinmang.github.io/Actuarial-Analyst-Portfolio/lab/) · [Worked solutions](lab/README.md) · [ASSA and IFoA study map](lab/PATHWAYS.md) · [Excel capital stress test](lab/Capital.xlsx)
+
+| Role | Decision | Evidence |
+|---|---|---|
+| Junior | Explain who benefited from the earnings change | [IFRS 17 attribution](lab/out/earnings.csv) |
+| Intermediate | Decide whether segmentation helps and value contingent benefits | [Poisson and survival models in R](lab/models.R) |
+| Manager | Challenge claims estimates against the final diagonal | [SQL](lab/validation.sql) and [SAS](lab/validate.sas) |
+| Head of actuarial | Test a funding plan and estimate the cost of a floor | [10,000 paths per spread](lab/out/funding.csv) and [replication](lab/hedge.py) |
+| Executive | Set a capital escalation threshold and challenge a bank model | [VBA](lab/CapitalAudit.bas) and [credit backtest](lab/out/credit.csv) |
+
+Run **python lab/rebuild.py** with Python 3.11 and Rscript on PATH. These new studies include simulated scenarios. The roles are educational exercises.
+
+## Seven original decisions
 
 | Study | Finding worth challenging | Evidence |
 |---|---|---|
@@ -38,4 +52,4 @@ Only base R and the Python standard library are required. Keep Python assertions
 
 The [data folder](data) contains selected published figures and a SAMRC source manifest. Optional mortality refresh requires openpyxl 3.1.5, internet access and python src/extract.py. The original reports remain with their publishers. Source mappings, historical dates, assumptions, limitations and file checks are documented in [sources.md](sources.md).
 
-Independent educational work with AI-assisted development. No employer or client records were used. No stochastic simulation, professional sign-off or independent peer review is claimed.
+Independent educational work with AI-assisted development. No employer or client records were used. Simulation is confined to the new lab. No professional sign-off or independent peer review is claimed.

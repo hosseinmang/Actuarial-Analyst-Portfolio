@@ -1,0 +1,13 @@
+basis,period,method,n,mae,bias,rmse
+gross,development,unchanged,10,2486.1,-2486.1,3389.11037
+gross,development,pooled,10,575.5990633,-438.4561795,749.3969147
+gross,development,equal_weight,10,582.1559293,-440.1669824,756.1081229
+gross,holdout,unchanged,5,1347.4,-1347.4,2090.6599437
+gross,holdout,pooled,5,224.1018541,97.2919098,288.9220979
+gross,holdout,equal_weight,5,198.2060427,74.7469297,250.2925643
+net,development,unchanged,10,1348.8,-1348.8,1919.7172709
+net,development,pooled,10,204.6580854,-119.7386696,311.261222
+net,development,equal_weight,10,204.07192,-121.7037375,311.4775544
+net,holdout,unchanged,5,861.2,-861.2,1614.3345378
+net,holdout,pooled,5,77.2834801,-54.8233983,145.8411227
+net,holdout,equal_weight,5,81.4429303,-57.3205316,152.1295751

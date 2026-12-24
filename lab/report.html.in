@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five actuarial decisions | Hossein Monyemakwele</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#10383c;background:#f8f7f1;font:16px/1.55 system-ui;font-variant-numeric:tabular-nums}header{background:#10383c;color:#fff;padding:28px 0 46px}
+main,.top{max-width:1090px;width:91%;margin:auto}a{color:inherit;text-underline-offset:4px}nav,section,.controls{display:flex;gap:32px;justify-content:space-between;flex-wrap:wrap}nav{font-size:14px;color:#94e4c0}
+h1,h2{font:normal clamp(36px,5vw,68px)/1.06 Georgia;margin:38px 0 14px}h2{font-size:34px;margin:8px 0 14px}p{max-width:68ch;margin:10px 0}
+section{padding:42px 0;border-bottom:1px solid #aec1b9}article{flex:1 1 320px}aside{flex:1.3 1 390px;background:white;padding:22px;border-top:3px solid #037664;align-self:center}
+small,strong{font-weight:650;color:#007163}small{letter-spacing:.12em}button,select{font:inherit;color:inherit;background:#edf4ef;border:1px solid #a5bcb5;border-radius:4px;padding:4px 9px}input{accent-color:#007163;width:100%}
+.bar{display:grid;grid-template-columns:30% 1fr 25%;gap:8px;align-items:center;margin:12px 0;font-size:14px}.bar b{display:block;height:16px;background:#057b68}.bar span:last-child{text-align:right}.bar .neg{background:#ae4524}
+label{flex:1}output{display:block;font:normal 30px Georgia;margin:12px 0}footer{padding:26px 0}aside p,article a{font-size:14px} @media(max-width:560px){.bar{font-size:12px}aside{padding:12px}.controls{gap:14px}section{gap:16px}}
+</style>
+<header><div class="top"><nav><a href="../index.html">HM / Actuarial portfolio</a><a href="https://github.com/hosseinmang/Actuarial-Analyst-Portfolio/tree/main/lab">Methods and source code ↗</a></nav>
+<h1>Five actuarial decisions</h1><p>Follow an earnings reconciliation through to a board challenge. Each case uses its own population. Change the assumptions to see which conclusions hold.</p></div></header>
+<main>
+<section><article><small>01 / JUNIOR</small><h2>Who gained from the improvement?</h2><p>Santam’s group result after insurance finance rose R859m in 2024. Shareholders gained R2,022m while the policyholder and cellholder result fell R1,163m.</p><a href="out/earnings.csv">Inspect the earnings bridge</a></article>
+<aside><label>2023–24 change (Rm) <select id="scope"><option>Group</option><option>Shareholder</option><option>Policyholder</option></select></label><div id="bridge"></div></aside></section>
+<section><article><small>02 / INTERMEDIATE</small><h2>Does segmentation improve pricing?</h2><p>Compare predicted claims with observed claims in each age band of a 1973 motor portfolio. Each prediction uses cells excluded from model fitting.</p><a href="out/calibration.csv">Download calibration</a> &nbsp; <a href="out/health.csv">Explore survival benefits</a></article>
+<aside><label>Age <select id="age"></select></label><div id="motor"></div><p>Quarterly counts. Exposure is the number of holders in each cell.</p></aside></section>
+<section><article><small>03 / MANAGER</small><h2>Which forecast survives a new year?</h2><p>Compare average absolute errors on Santam Limited claim estimates. The last diagonal tests five forecasts against 2024 observations. Errors share a calendar year.</p><a href="out/forecasts.csv">Audit every prediction</a></article>
+<aside><div class="controls"><select aria-label="Reinsurance basis" id="basis"><option>gross</option><option>net</option></select><select aria-label="Evaluation" id="period"><option>holdout</option><option>development</option></select></div><p>Mean absolute error (Rm) · Lower is better</p><div id="claims"></div></aside></section>
+<section><article><small>04 / HEAD OF ACTUARIAL</small><h2>Could contributions miss the target?</h2><p>Test a 12% supplementary payroll contribution against the GEPF’s 2024 full-reserve shortfall. Positive values mean a gap remains after ten years. Scenarios use assumed shocks.</p><a href="out/funding.csv">Funding results</a> &nbsp; <a href="out/hedge.csv">Floor valuation</a></article>
+<aside><label>Mean gap carry above salary growth <select id="spread"><option value="-0.02">−2 pts</option><option value="0" selected>0 pts</option><option value="0.02">+2 pts</option></select></label><p>Residual gap as % of final annual payroll</p><div id="fund"></div></aside></section>
+<section><article><small>05 / EXECUTIVE</small><h2>When does the buffer disappear?</h2><p>Stress Santam Group’s rounded 2024 capital against its 145% internal target. A deficit indicates the amount required to restore coverage if the requirement stays fixed after the shock.</p><a href="Capital.xlsx">Open Excel model</a> &nbsp; <a href="out/credit.csv">Bank credit challenge</a></article>
+<aside><div class="controls"><label>Capital loss <strong id="la"></strong><input type="range" id="loss" min="0" max="20" step=".5" value="10"></label><label>Requirement rise <strong id="ga"></strong><input type="range" id="growth" min="0" max="20" step=".5" value="5"></label></div><output id="result"></output><p id="limit"></p></aside></section>
+<footer>Historical teaching cases. Sources and assumptions are in the <a href="https://github.com/hosseinmang/Actuarial-Analyst-Portfolio/blob/main/lab/README.md">research notes</a>.</footer></main>
+<script>
+const data=__DATA__, el=id=>document.getElementById(id), val=id=>el(id).value
+function bars(id,names,values,suffix=''){
+ const max=Math.max(1,...values.map(Math.abs))
+ el(id).replaceChildren(...values.map((x,i)=>{
+ const row=document.createElement('div');row.className='bar'
+ const label=document.createElement('span'),track=document.createElement('div'),bar=document.createElement('b'),number=document.createElement('span')
+ label.textContent=names[i];number.textContent=(+x).toLocaleString('en-ZA',{maximumFractionDigits:1})+suffix
+ bar.style.width=100*Math.abs(x)/max+'%';if(x<0)bar.className='neg'
+ track.append(bar);row.append(label,track,number);return row}))
+}
+data.calibration.forEach(r=>el('age').add(new Option(r.Age,r.Age)))
+function draw(){
+ const e=data.earnings.find(r=>r.scope===val('scope'))
+ bars('bridge',['Scale','Margin','Issued finance','Held finance','Total'],[e.scale,e.margin,e.issued,e.held,e.delta])
+ const m=data.calibration.find(r=>r.Age===val('age'))
+ bars('motor',['Observed','Flat rate','Poisson GLM'],[m.Claims,m.flat,m.glm])
+ const c=data.scores.filter(r=>r.basis===val('basis')&&r.period===val('period'))
+ bars('claims',['Unchanged','Pooled','Equal weight'],c.map(r=>r.mae))
+ const f=data.funding.find(r=>+r.spread===+val('spread'))
+ bars('fund',['Median','95th pct','Worst 5% avg'],[f.median_gap_payroll,f.p95,f.worst5_mean].map(x=>100*x),'%')
+ const l=+val('loss'),g=+val('growth'),a=15800*(1-l/100),r=9500*(1+g/100),b=a-1.45*r
+ el('la').textContent=l+'%';el('ga').textContent=g+'%'
+ el('result').textContent=(100*a/r).toFixed(1)+'% cover · R'+Math.abs(b).toFixed(2)+'m '+(b<0?'deficit':'buffer')
+ el('limit').textContent=1.45*r>15800?'The requirement alone breaches the target.':'Loss at target: '+(100*(1-1.45*r/15800)).toFixed(2)+'%.'
+}
+document.querySelectorAll('input,select').forEach(x=>x.oninput=draw);draw()
+</script></html>
