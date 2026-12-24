@@ -5,4 +5,3 @@ __pycache__/
 .Rhistory
 .RData
 *.log
-.pytest_cache/

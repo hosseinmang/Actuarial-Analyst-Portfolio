@@ -20,7 +20,7 @@ How much can an insurer or pension fund conclude from its published accounts? Th
 
 ## The actuarial ladder: junior to executive
 
-[Five further projects](ladder/README.md) on real data, one for each career stage: [life pricing](ladder/1-junior-life-pricing), [motor and large-loss pricing](ladder/2-intermediate-motor-pricing), [reserving](ladder/3-manager-reserving), [economic capital](ladder/4-head-capital) and [five-year strategy](ladder/5-executive-strategy). A [pathway map](ladder/PATHWAY.md) links the work to every ASSA and IFoA subject and shows the gaps.
+[Five further projects](ladder/README.md) on real data, one for each career stage: [life pricing](ladder/1-junior-life-pricing), [motor and large-loss pricing](ladder/2-intermediate-motor-pricing), [reserving](ladder/3-manager-reserving), [economic capital](ladder/4-head-capital) and [five-year strategy](ladder/5-executive-strategy). A [pathway map](ladder/PATHWAY.md) links the work to every ASSA and IFoA subject and shows the gaps. Unlike the seven studies, levels 3 to 5 use simulation.
 
 ## Explore the tools
 
