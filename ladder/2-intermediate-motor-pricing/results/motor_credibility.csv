@@ -1,0 +1,5 @@
+district,expected_claims,actual_over_expected,credibility,credibility_estimate
+1,1431.3,0.9648,0.9069,0.9711
+2,900.2,0.9898,0.8597,0.9957
+3,551.9,1.0019,0.7898,1.0082
+4,267.5,1.2186,0.6456,1.1524

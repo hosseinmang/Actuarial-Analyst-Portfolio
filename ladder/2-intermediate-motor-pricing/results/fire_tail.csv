@@ -1,0 +1,4 @@
+return_period_years,gpd,lognormal,exponential_tail
+10,133.8,23.2,74.7
+50,302.6,31.5,97.4
+200,606.7,40.1,116.9

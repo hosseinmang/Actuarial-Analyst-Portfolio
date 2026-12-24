@@ -1,0 +1,5 @@
+model,parameters,deviance,residual_df,aic
+No rating factors,1,236.26,63,555.58
+Main effects,10,51.42,54,388.74
+All two-way interactions,37,27.29,27,418.61
+Negative binomial main effects,11,51.42,53,390.72

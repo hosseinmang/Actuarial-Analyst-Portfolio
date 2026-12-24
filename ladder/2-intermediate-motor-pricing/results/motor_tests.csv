@@ -1,0 +1,5 @@
+term,df,lr_statistic,p_value
+district,3,13.87,0.00309
+car_group,3,88.67,4.24e-19
+age_band,3,84.87,2.77e-18
+all interactions,27,24.13,0.623
