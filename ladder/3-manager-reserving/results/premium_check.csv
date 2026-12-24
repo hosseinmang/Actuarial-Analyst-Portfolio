@@ -1,0 +1,5 @@
+line,same_as,accident_year,exact_matches,insurers
+wkcomp,othliab,2001,66,66
+wkcomp,comauto,2003,1,54
+wkcomp,othliab,2000,1,60
+wkcomp,othliab,2003,1,56

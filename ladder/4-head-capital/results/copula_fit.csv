@@ -1,0 +1,13 @@
+copula,composite_log_likelihood
+Gaussian,35.83
+Student-t with 3 df,-13.77
+Student-t with 4 df,6.59
+Student-t with 5 df,16.25
+Student-t with 6 df,21.63
+Student-t with 8 df,27.17
+Student-t with 10 df,29.87
+Student-t with 15 df,32.73
+Student-t with 20 df,33.84
+Student-t with 30 df,34.73
+Student-t with 50 df,35.28
+Student-t with 100 df,35.6

@@ -1,0 +1,11 @@
+line,risk,premium,mean,loss_ratio,cv,own_sd,market_sd,own_weight,used_sd
+comauto,Premium,16846.0,9573.1077,0.5683,0.2508,0.1516,0.1192,0.6959,0.1425
+othliab,Premium,44280.0,25386.5838,0.5733,0.1456,0.0564,0.1469,0.7942,0.0835
+ppauto,Premium,59010.0,35694.2162,0.6049,0.0893,0.0444,0.0721,0.7074,0.054
+prodliab,Premium,5413.0,2916.6048,0.5388,0.2408,0.1122,0.1741,0.76,0.1298
+wkcomp,Premium,41773.0,21289.9845,0.5097,0.1641,0.0623,0.1278,0.7501,0.0836
+comauto,Reserve,,13720.0,,0.301,,,,
+othliab,Reserve,,39587.0,,0.225,,,,
+ppauto,Reserve,,47860.0,,0.1194,,,,
+prodliab,Reserve,,12361.0,,0.6416,,,,
+wkcomp,Reserve,,31294.0,,0.1308,,,,

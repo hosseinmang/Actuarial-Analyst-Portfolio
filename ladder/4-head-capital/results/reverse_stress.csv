@@ -1,0 +1,12 @@
+component,average_loss,share_pct
+Commercial motor: premium risk,2220.9,2.7
+Other liability: premium risk,3730.6,4.6
+Private motor: premium risk,3067.9,3.8
+Product liability: premium risk,734.2,0.9
+Workers' compensation: premium risk,2859.6,3.5
+Commercial motor: reserve risk,5056.3,6.2
+Other liability: reserve risk,13300.8,16.3
+Private motor: reserve risk,7087.8,8.7
+Product liability: reserve risk,16667.6,20.4
+Workers' compensation: reserve risk,4187.4,5.1
+Market risk,22842.5,27.9

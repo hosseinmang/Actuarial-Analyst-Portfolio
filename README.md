@@ -32,6 +32,10 @@ Run **python lab/rebuild.py** with Python 3.11 and Rscript on PATH. These new st
 | 06 Economic capital | Holding the requirement fixed, about 12.82% of available capital separates the group from its lower target. | [Stress grid](results/capital_grid.csv) · [R](src/analysis.R) |
 | 07 Pensions | The GEPF’s 119.0% and 81.6% funding ratios use the same assets but different reserve bases. | [Funding](results/funding.csv) · [Contribution illustrations](results/contributions.csv) |
 
+## The actuarial ladder: junior to executive
+
+[Five further projects](ladder/README.md) on real data, one for each career stage: [life pricing](ladder/1-junior-life-pricing), [motor and large-loss pricing](ladder/2-intermediate-motor-pricing), [reserving](ladder/3-manager-reserving), [economic capital](ladder/4-head-capital) and [five-year strategy](ladder/5-executive-strategy). A [pathway map](ladder/PATHWAY.md) links the work to every ASSA and IFoA subject and shows the gaps. Unlike the seven studies, levels 3 to 5 use simulation.
+
 ## Explore the tools
 
 - **Python and SQLite** reproduce mortality revisions, claims projections and financing sensitivities. [Model](src/model.py)

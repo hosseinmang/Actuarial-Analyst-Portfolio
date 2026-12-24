@@ -1,0 +1,15 @@
+component,standalone_var995,tail_share_pct,allocated_capital
+Commercial motor: premium risk,8099.4,2.7,2314.8
+Other liability: premium risk,11100.2,4.5,3853.0
+Private motor: premium risk,8963.8,3.6,3068.1
+Product liability: premium risk,2302.7,0.9,768.1
+Workers' compensation: premium risk,10693.0,3.4,2874.3
+Commercial motor: reserve risk,14464.8,6.2,5272.3
+Other liability: reserve risk,28700.7,16.2,13758.9
+Private motor: reserve risk,16822.9,8.6,7261.3
+Product liability: reserve risk,35026.1,22.7,19187.3
+Workers' compensation: reserve risk,12036.1,5.1,4312.9
+Market risk,43398.9,26.0,22024.0
+Sum of standalone,191608.6,,
+Diversification benefit,-106913.6,,
+Required capital (99.5% VaR),84695.0,100.0,84695.0
