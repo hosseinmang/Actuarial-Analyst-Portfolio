@@ -1,0 +1,10 @@
+scenario,var995,tvar99,change_pct
+"Base: correlations from data, Gaussian copula",84695.0,88388.4,0.0
+Lines independent,70708.1,73432.3,-16.5
+All line correlations 0.5,106712.5,112069.5,26.0
+"Student-t copula, 4 df (rejected by the data)",93345.9,99733.2,10.2
+Underwriting and market losses 0.25 correlated,94542.1,98465.7,11.6
+Reserve risk at Mack's stated error (no uplift),63721.9,65737.0,-24.8
+Premium risk from the market curve only,91310.7,95173.4,7.8
+No equities,84421.1,88217.0,-0.3
+Equities 40%,91623.5,95474.9,8.2

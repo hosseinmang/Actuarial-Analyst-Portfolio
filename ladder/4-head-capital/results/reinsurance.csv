@@ -1,0 +1,8 @@
+option,required_capital,capital_released,annual_cost,value_of_capital_released,net_value,break_even_cost_of_capital_pct
+No reinsurance,84695.0,0.0,0.0,0.0,0.0,
+"25% quota share, all lines",81732.2,2962.8,4729.6,237.0,-4492.6,159.6
+"25% quota share, other liability only",83910.3,784.7,1181.0,62.8,-1118.2,150.5
+Stop loss: 20% of premium above a 65% loss ratio,82627.0,2068.0,319.5,165.4,-154.1,15.5
+Stop loss: 20% of premium above a 70% loss ratio,84362.4,332.6,98.3,26.6,-71.7,29.5
+Adverse development cover: product liability reserves,78579.9,6115.2,976.5,489.2,-487.3,16.0
+Adverse development cover: product and other liability reserves,67818.6,16876.4,2156.5,1350.1,-806.3,12.8

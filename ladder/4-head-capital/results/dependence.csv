@@ -1,0 +1,11 @@
+line_a,line_b,insurer_years,kendall_tau,p_value,gaussian_rho,worst_tenth_ratio
+comauto,othliab,351,0.0746,0.037,0.125,1.71
+comauto,ppauto,311,0.2211,6.05e-09,0.3202,1.61
+comauto,prodliab,49,0.017,0.863,0.0043,0
+comauto,wkcomp,249,0.1553,0.000261,0.224,2.01
+othliab,ppauto,269,0.0974,0.0172,0.1555,1.86
+othliab,prodliab,38,0.1095,0.333,0.1636,2.63
+othliab,wkcomp,184,0.0871,0.0793,0.1013,1.63
+ppauto,prodliab,37,0.0691,0.547,0.1218,0
+ppauto,wkcomp,141,0.1499,0.00834,0.2324,2.13
+prodliab,wkcomp,35,0.3042,0.0102,0.4744,0

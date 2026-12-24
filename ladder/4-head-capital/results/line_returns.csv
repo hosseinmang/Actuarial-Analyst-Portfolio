@@ -1,0 +1,6 @@
+line,premium,mean_loss_ratio_pct,expected_profit,allocated_capital,return_on_capital_pct,economic_profit
+Commercial motor,16846.0,56.8,1376.8,7587.1,18.1,769.8
+Other liability,44280.0,57.3,3395.4,17611.8,19.3,1986.5
+Private motor,59010.0,60.5,2662.3,10329.5,25.8,1835.9
+Product liability,5413.0,53.9,601.8,19955.4,3.0,-994.6
+Workers' compensation,41773.0,51.0,5862.5,7187.2,81.6,5287.5
