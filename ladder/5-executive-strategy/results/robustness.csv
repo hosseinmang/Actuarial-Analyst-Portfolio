@@ -1,0 +1,9 @@
+strategy,Base,Loss ratios 5 points worse,Loss ratios 10 points worse,Growth costs twice as much,Business sold for 1.3 times net assets
+A. Steady: 3% growth everywhere,0.0,0.0,0.0,0.0,0.0
+B. Grow workers' compensation 12% a year,1814.0,524.0,-729.0,-482.0,3367.0
+C. Stop writing product liability,549.0,967.0,1193.0,549.0,-3483.0
+D. B plus C,2272.0,1354.0,321.0,-57.0,-50.0
+"E. Steady, no equities",-5977.0,-5837.0,-5640.0,-5977.0,-5229.0
+"F. Steady, 40% equities",3052.0,3338.0,3631.0,3052.0,5389.0
+"G. Steady, reinsure old liability reserves",824.0,730.0,526.0,824.0,105.0
+"H. B, C and G together",3182.0,2244.0,1102.0,853.0,151.0

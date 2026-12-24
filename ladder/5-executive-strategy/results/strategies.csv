@@ -1,0 +1,9 @@
+strategy,value,value_added,against_steady,std_error,bad_case_value_p5,chance_of_capital_call_pct,average_call_if_needed,premium_2012,required_capital_2012
+A. Steady: 3% growth everywhere,146361.9,19319.4,0.0,0.0,102660.1,0.7,15001.9,193972.1,100402.9
+B. Grow workers' compensation 12% a year,148176.3,21133.8,1814.4,10.8,103340.3,1.0,13482.5,219164.0,106854.0
+C. Stop writing product liability,146910.5,19868.0,548.6,12.8,104141.4,0.3,14729.8,187696.9,84418.1
+D. B plus C,148633.8,21591.3,2271.9,12.6,104706.2,0.4,14177.5,212888.8,91310.5
+"E. Steady, no equities",140384.8,13342.2,-5977.1,44.1,93601.7,1.5,13111.5,193972.1,103987.3
+"F. Steady, 40% equities",149414.3,22371.8,3052.4,43.5,105243.7,1.6,12958.2,193972.1,109265.4
+"G. Steady, reinsure old liability reserves",147186.0,20143.5,824.1,30.0,106262.2,0.3,8415.0,193972.1,98089.7
+"H. B, C and G together",149543.4,22500.9,3181.5,33.6,108906.4,0.2,8535.0,212888.8,88964.6
