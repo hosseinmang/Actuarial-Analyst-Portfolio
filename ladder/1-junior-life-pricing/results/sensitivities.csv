@@ -1,0 +1,6 @@
+scenario,net_premium,gross_premium,gross_change_pct
+Base,3551.65,4488.25,0.0
+Interest 5%,3789.49,4694.18,4.59
+Interest 9%,3337.84,4307.96,-4.02
+Mortality +10%,3902.99,4887.58,8.9
+Mortality -10%,3199.63,4088.26,-8.91
